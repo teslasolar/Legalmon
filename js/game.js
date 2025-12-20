@@ -252,10 +252,22 @@ This is where constitutional questions are decided and legal precedent is set fo
         actions.push({ icon: '🎓', text: 'Talk to Professor', action: 'professor' });
     }
 
-    // Case Leader if available
-    const caseLeader = CASE_LEADERS.find(cl => cl.id === location.replace('-', '-'));
-    if (caseLeader) {
-        actions.push({ icon: '⚔️', text: `Challenge ${caseLeader.name}`, action: 'leader' });
+    // Case Leader if available at this location
+    const leaderMap = {
+        'law-school': 0,      // Judge Minor
+        'courthouse': 1,       // Arbitrator Chen
+        'corporate-tower': 3,  // CEO Sterling
+        'capitol-hill': 4      // Chief Justice Okonkwo
+    };
+    const leaderIdx = leaderMap[location];
+    if (leaderIdx !== undefined) {
+        const caseLeader = CASE_LEADERS[leaderIdx];
+        const defeated = GameState.player.badges.includes(caseLeader.badge);
+        actions.push({
+            icon: defeated ? '✅' : '⚔️',
+            text: defeated ? `${caseLeader.name} (Defeated)` : `Challenge ${caseLeader.name}`,
+            action: 'leader'
+        });
     }
 
     // Travel options
@@ -640,6 +652,20 @@ function attemptSettle() {
 }
 
 function endBattle() {
+    // Sync battle state back to party immediately
+    const partyMon = GameState.player.party.find(m =>
+        m.speciesId === battleSystem.playerLegalmon.speciesId);
+    if (partyMon) {
+        partyMon.currentStanding = battleSystem.playerLegalmon.currentStanding;
+    }
+
+    // Check if this is a Case Leader battle
+    if (battleSystem.isLeaderBattle && GameState.currentLeader) {
+        handleLeaderBattleEnd();
+        return;
+    }
+
+    // Regular wild battle
     const summary = battleSystem.getBattleSummary();
 
     if (summary.state === 'victory') {
@@ -647,13 +673,16 @@ function endBattle() {
         addBattleMessage(`Victory! Gained ${exp} experience!`, 'critical');
 
         // Apply experience to player's active Legalmon
-        const playerMon = GameState.player.party[0];
-        playerMon.experience += exp;
+        const activeMon = GameState.player.party.find(m =>
+            m.speciesId === battleSystem.playerLegalmon.speciesId);
+        if (activeMon) {
+            activeMon.experience += exp;
 
-        // Check for level up
-        while (playerMon.experience >= playerMon.experienceToNext) {
-            playerMon.experience -= playerMon.experienceToNext;
-            levelUp(playerMon);
+            // Check for level up
+            while (activeMon.experience >= activeMon.experienceToNext) {
+                activeMon.experience -= activeMon.experienceToNext;
+                levelUp(activeMon);
+            }
         }
 
         // Money reward
@@ -667,13 +696,6 @@ function endBattle() {
     }
 
     setTimeout(() => {
-        // Sync battle state back to party
-        const partyMon = GameState.player.party.find(m =>
-            m.speciesId === battleSystem.playerLegalmon.speciesId);
-        if (partyMon) {
-            partyMon.currentStanding = battleSystem.playerLegalmon.currentStanding;
-        }
-
         showScreen('game');
         updateGameScreen();
     }, 2000);
@@ -1070,12 +1092,205 @@ ${GameState.player.badges.length > 0
 }
 
 function challengeCaseLeader() {
-    // Simplified - would need proper case leader battle implementation
+    const location = GameState.player.currentLocation;
+
+    // Map locations to case leaders
+    const leaderMap = {
+        'law-school': 0,      // Judge Minor - Traffic Court
+        'courthouse': 1,       // Arbitrator Chen - Small Claims
+        'corporate-tower': 3,  // CEO Sterling - Corporate Board
+        'capitol-hill': 4      // Chief Justice Okonkwo - Appeals
+    };
+
+    const leaderIdx = leaderMap[location];
+    if (leaderIdx === undefined) {
+        showDialogue('⚔️ Challenge', 'No Case Leader here. Keep exploring!',
+            [{ text: 'OK', action: hideDialogue }]);
+        return;
+    }
+
+    const leader = CASE_LEADERS[leaderIdx];
+
+    // Check if already defeated
+    if (GameState.player.badges.includes(leader.badge)) {
+        showDialogue(leader.name, `You've already won the ${leader.badge}! Keep progressing.`,
+            [{ text: 'OK', action: hideDialogue }]);
+        return;
+    }
+
+    // Check if player has healthy Legalmon
+    const healthyMon = GameState.player.party.find(m => m.currentStanding > 0);
+    if (!healthyMon) {
+        showDialogue('⚠️ Warning', 'Your Legalmon need healing before challenging a Case Leader!',
+            [{ text: 'OK', action: hideDialogue }]);
+        return;
+    }
+
+    // Start case leader battle
     showDialogue(
-        '⚔️ Challenge',
-        'Case Leader battles coming soon! Keep training your Legalmon.',
-        [{ text: 'OK', action: hideDialogue }]
+        `⚖️ ${leader.title}`,
+        `<strong>${leader.name}</strong>\n\n"${leader.dialogue.intro}"\n\nTeam: ${leader.team.length} Legalmon`,
+        [
+            { text: '⚔️ Accept Challenge!', action: () => startCaseLeaderBattle(leader) },
+            { text: 'Not yet...', action: hideDialogue }
+        ]
     );
+}
+
+function startCaseLeaderBattle(leader) {
+    hideDialogue();
+
+    // Store leader info for multi-battle
+    GameState.currentLeader = leader;
+    GameState.leaderTeamIndex = 0;
+
+    // Get first opponent
+    const firstOpp = leader.team[0];
+    const oppMon = createLegalmonInstance(firstOpp.id, firstOpp.level);
+
+    // Get player's first healthy Legalmon
+    const playerMon = GameState.player.party.find(m => m.currentStanding > 0);
+
+    // Start battle (not wild)
+    battleSystem.startBattle(playerMon, oppMon, false);
+    battleSystem.isLeaderBattle = true;
+
+    showScreen('battle');
+    updateBattleUI();
+
+    document.getElementById('battle-messages').innerHTML = '';
+    addBattleMessage(`${leader.name} sent out ${oppMon.name}!`, 'system');
+    addBattleMessage(`Go, ${playerMon.name}!`, 'system');
+}
+
+function handleLeaderBattleEnd() {
+    const leader = GameState.currentLeader;
+    const summary = battleSystem.getBattleSummary();
+
+    if (summary.state === 'victory') {
+        // Check if more team members
+        GameState.leaderTeamIndex++;
+
+        if (GameState.leaderTeamIndex < leader.team.length) {
+            // Send out next Legalmon
+            const nextOpp = leader.team[GameState.leaderTeamIndex];
+            const oppMon = createLegalmonInstance(nextOpp.id, nextOpp.level);
+
+            // Find player's current active (or next healthy)
+            let playerMon = battleSystem.playerLegalmon;
+            if (playerMon.currentStanding <= 0) {
+                playerMon = GameState.player.party.find(m => m.currentStanding > 0);
+                if (!playerMon) {
+                    // Player lost
+                    leaderBattleLost(leader);
+                    return;
+                }
+            }
+
+            // Continue battle
+            battleSystem.opponentLegalmon = oppMon;
+            battleSystem.battleState = 'active';
+
+            addBattleMessage(`${leader.name} sent out ${oppMon.name}!`, 'system');
+            updateBattleUI();
+
+            // Award exp for defeated opponent
+            const exp = leader.team[GameState.leaderTeamIndex - 1].level * 15;
+            awardExperience(exp);
+
+        } else {
+            // Defeated all - victory!
+            leaderBattleWon(leader);
+        }
+    } else if (summary.state === 'defeat') {
+        // Check if player has more Legalmon
+        const nextMon = GameState.player.party.find(m =>
+            m.currentStanding > 0 && m !== battleSystem.playerLegalmon
+        );
+
+        if (nextMon) {
+            // Force switch
+            showSwitchOptions();
+        } else {
+            leaderBattleLost(leader);
+        }
+    }
+}
+
+function awardExperience(exp) {
+    const playerMon = battleSystem.playerLegalmon;
+    const partyMon = GameState.player.party.find(m => m.speciesId === playerMon.speciesId);
+
+    if (partyMon) {
+        partyMon.experience += exp;
+        addBattleMessage(`Gained ${exp} experience!`, 'effective');
+
+        // Check level up
+        while (partyMon.experience >= partyMon.experienceToNext) {
+            partyMon.experience -= partyMon.experienceToNext;
+            levelUp(partyMon);
+
+            // Sync back to battle
+            battleSystem.playerLegalmon.level = partyMon.level;
+            battleSystem.playerLegalmon.maxStanding = partyMon.maxStanding;
+            battleSystem.playerLegalmon.stats = { ...partyMon.stats };
+        }
+    }
+}
+
+function leaderBattleWon(leader) {
+    addBattleMessage(`You defeated ${leader.name}!`, 'critical');
+
+    // Award badge
+    GameState.player.badges.push(leader.badge);
+
+    // Award money
+    const prize = leader.team.reduce((sum, m) => sum + m.level * 20, 0);
+    GameState.player.money += prize;
+
+    setTimeout(() => {
+        showDialogue(
+            `🏆 VICTORY!`,
+            `${leader.name}: "${leader.dialogue.win}"\n\n` +
+            `You received the <strong>${leader.badge}</strong>!\n` +
+            `Prize money: $${prize}`,
+            [{
+                text: 'Amazing!',
+                action: () => {
+                    hideDialogue();
+                    GameState.currentLeader = null;
+                    showScreen('game');
+                    updateGameScreen();
+                }
+            }]
+        );
+    }, 1500);
+}
+
+function leaderBattleLost(leader) {
+    addBattleMessage(`You lost to ${leader.name}...`, 'ineffective');
+
+    // Lose some money
+    const loss = Math.floor(GameState.player.money * 0.1);
+    GameState.player.money -= loss;
+
+    setTimeout(() => {
+        showDialogue(
+            '❌ DEFEAT',
+            `${leader.name}: "${leader.dialogue.lose}"\n\n` +
+            `Lost $${loss} in court fees.\n` +
+            `Train harder and try again!`,
+            [{
+                text: 'I\'ll be back!',
+                action: () => {
+                    hideDialogue();
+                    GameState.currentLeader = null;
+                    showScreen('game');
+                    updateGameScreen();
+                }
+            }]
+        );
+    }, 1500);
 }
 
 // ═══════════════════════════════════════════════════════════════
