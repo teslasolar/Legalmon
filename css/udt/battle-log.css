@@ -7,10 +7,13 @@
     background: var(--bg-dark);
     border: 3px solid var(--accent-blue);
     padding: 15px;
-    height: 140px;
+    flex: 1;
+    min-height: 120px;
+    max-height: 25vh;
     overflow-y: auto;
     scroll-behavior: smooth;
     border-radius: 8px;
+    margin: 0 10px;
 }
 
 #battle-messages {

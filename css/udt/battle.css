@@ -3,15 +3,20 @@
  * ISA-101 Battle UI
  * Battle screen styles
  */
-#battle-screen { padding: 0; justify-content: flex-start; }
+#battle-screen {
+    padding: 0;
+    justify-content: flex-start;
+    height: 100vh;
+    overflow: hidden;
+}
 
 #battle-arena {
-    flex: 1;
+    flex: 0 0 auto;
     display: flex;
     flex-direction: column;
-    padding: 20px;
+    padding: 15px;
     background: linear-gradient(180deg, #1a1a3e 0%, #2a2a4e 50%, #1a1a3e 100%);
-    min-height: 300px;
+    max-height: 42vh;
 }
 
 .battle-panel {
