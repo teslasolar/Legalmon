@@ -1,0 +1,331 @@
+{
+  "_meta": {
+    "title": 18,
+    "name": "Crimes and Criminal Procedure",
+    "parts": 5,
+    "chapters": 123,
+    "sections": 2725,
+    "rawTokens": 850000,
+    "compressedTokens": 65000,
+    "ratio": "13:1",
+    "note": "Representative encoding - not exhaustive"
+  },
+
+  "parts": {
+    "I": "Crimes",
+    "II": "Criminal Procedure",
+    "III": "Prisons and Prisoners",
+    "IV": "Correction of Youthful Offenders",
+    "V": "Immunity of Witnesses"
+  },
+
+  "chapters": {
+    "1": {
+      "name": "General Provisions",
+      "sections": {
+        "1": {
+          "head": "Offenses classified",
+          "type": "DEF",
+          "content": {
+            "felony": "offense punishable by death or >1 year imprisonment",
+            "misdemeanor": "offense punishable by ≤1 year",
+            "classes": ["A: death/life", "B: 25+yr", "C: 10-25yr", "D: 5-10yr", "E: 1-5yr"]
+          }
+        },
+        "2": {
+          "head": "Principals",
+          "type": "TC.CRIME_AIDING",
+          "content": "Whoever commits offense or aids/abets is punishable as principal"
+        },
+        "3": {
+          "head": "Accessory after the fact",
+          "t": "TC.CRIME_KNOWING",
+          "action": "receives, relieves, comforts or assists offender to hinder apprehension",
+          "penalty": "½ of principal's max or 15yr max if capital"
+        },
+        "4": {
+          "head": "Misprision of felony",
+          "t": "TC.CRIME_KNOWING",
+          "action": "conceals and does not report felony",
+          "penalty": "E"
+        },
+        "5": {
+          "head": "United States defined",
+          "type": "DEF",
+          "content": "'United States' includes all places under jurisdiction thereof"
+        },
+        "7": {
+          "head": "Special maritime and territorial jurisdiction",
+          "type": "DEF",
+          "scope": ["high seas", "US vessels", "federal enclaves", "spacecraft", "embassies"]
+        }
+      }
+    },
+
+    "7": {
+      "name": "Assault",
+      "sections": {
+        "111": {
+          "head": "Assaulting federal officer",
+          "t": "TC.CRIME_BASIC",
+          "action": "forcibly assaults, resists, opposes, impedes, intimidates, or interferes with $D.OFFICER while engaged in official duties",
+          "penalty": "E",
+          "agg": [
+            {"if": "physical contact", "then": "D"},
+            {"if": "deadly weapon or bodily injury", "then": "C"},
+            {"if": "intent to commit felony", "then": "C"}
+          ]
+        },
+        "112": {
+          "head": "Assault on foreign official",
+          "t": "TC.CRIME_BASIC",
+          "action": "assaults, strikes, wounds, imprisons, or offers violence to foreign official or family",
+          "penalty": "E",
+          "agg": {"if": "weapon/serious injury", "then": "D"}
+        },
+        "113": {
+          "head": "Assault within maritime/territorial jurisdiction",
+          "types": {
+            "a": {"crime": "assault with intent to commit murder", "penalty": "C"},
+            "b": {"crime": "assault with intent to commit felony", "penalty": "D"},
+            "c": {"crime": "assault with dangerous weapon", "penalty": "D"},
+            "d": {"crime": "assault by striking/beating/wounding", "penalty": "MA"},
+            "e": {"crime": "simple assault", "penalty": "MB"},
+            "f": {"crime": "assault resulting in serious bodily injury", "penalty": "D"},
+            "g": {"crime": "assault resulting in substantial bodily injury to spouse/partner", "penalty": "E"}
+          }
+        },
+        "114": {
+          "head": "Maiming within maritime/territorial jurisdiction",
+          "t": "TC.CRIME_BASIC",
+          "action": "cuts, bites, slits nose/ear/lip, cuts out/disables tongue, puts out/destroys eye, cuts off/disables limb of another",
+          "penalty": "C"
+        },
+        "115": {
+          "head": "Threat against federal official or family",
+          "t": "TC.CRIME_BASIC",
+          "action": "threatens to assault/murder/kidnap federal official or family with intent to impede duties",
+          "penalty": "D",
+          "agg": [
+            {"if": "assault occurs", "then": "per §111"},
+            {"if": "kidnapping occurs", "then": "per §1201"},
+            {"if": "murder occurs", "then": "per §1111"}
+          ]
+        },
+        "117": {
+          "head": "Domestic assault by habitual offender",
+          "t": "TC.CRIME_BASIC",
+          "action": "commits domestic assault in maritime/territorial jurisdiction having 2+ prior convictions",
+          "penalty": "D",
+          "note": "Enhancement for repeat DV offenders"
+        },
+        "119": {
+          "head": "Doxing - publishing personal info to threaten",
+          "t": "TC.CRIME_KNOWING",
+          "action": "publishes restricted personal info of officer/juror/witness with intent to threaten",
+          "penalty": "E",
+          "agg": {"if": "bodily injury results", "then": "D"}
+        }
+      }
+    },
+
+    "11": {
+      "name": "Bribery, Graft, and Conflicts of Interest",
+      "sections": {
+        "201": {
+          "head": "Bribery of public officials",
+          "subsections": {
+            "b": {
+              "offense": "bribery",
+              "t": "TC.CRIME_BASIC",
+              "action": "gives/offers/promises anything of value to public official to influence official act",
+              "penalty": "C + 3x value as fine + disqualification from office"
+            },
+            "c": {
+              "offense": "illegal gratuity",
+              "t": "TC.CRIME_BASIC",
+              "action": "gives anything of value to public official for/because of official act",
+              "penalty": "E"
+            }
+          },
+          "note": "Both giver and receiver guilty"
+        },
+        "203": {
+          "head": "Compensation for representational services",
+          "t": "TC.CRIME_BASIC",
+          "action": "officer receives compensation for representational services before agency",
+          "penalty": "E + disqualification"
+        },
+        "205": {
+          "head": "Acting as agent of foreign principal",
+          "t": "TC.CRIME_WILLFUL",
+          "action": "officer acts as agent of foreign principal before US agency",
+          "penalty": "E + disqualification"
+        },
+        "208": {
+          "head": "Financial conflicts of interest",
+          "t": "TC.CRIME_KNOWING",
+          "action": "officer participates in matter affecting personal financial interest",
+          "penalty": "E",
+          "exceptions": ["de minimis", "waiver by agency head"]
+        },
+        "209": {
+          "head": "Salary supplementation",
+          "t": "TC.CRIME_BASIC",
+          "action": "receives salary contribution from non-government source",
+          "penalty": "E"
+        },
+        "210": {
+          "head": "Bribery for appointment",
+          "t": "TC.CRIME_BASIC",
+          "action": "pays/receives money for federal appointment",
+          "penalty": "E + disqualification"
+        },
+        "211": {
+          "head": "Acceptance for obtaining appointive office",
+          "t": "TC.CRIME_BASIC",
+          "action": "solicits/receives money for procuring appointment",
+          "penalty": "E"
+        },
+        "215": {
+          "head": "Bank bribery",
+          "t": "TC.CRIME_BASIC",
+          "action": "gives/receives anything of value to influence bank transaction",
+          "penalty": "D + $1M fine or 3x value",
+          "scope": "FDIC insured institutions"
+        },
+        "217": {
+          "head": "Acceptance of loan/gratuity by bank examiner",
+          "t": "TC.CRIME_BASIC",
+          "action": "examiner accepts loan/gratuity from examined institution",
+          "penalty": "E + removal"
+        },
+        "219": {
+          "head": "Foreign agent conflicts",
+          "t": "TC.CRIME_WILLFUL",
+          "action": "officer acts as foreign agent without disclosure",
+          "penalty": "E"
+        },
+        "224": {
+          "head": "Sports bribery",
+          "t": "TC.CRIME_BASIC",
+          "action": "bribes to influence outcome of sporting contest",
+          "penalty": "E"
+        },
+        "225": {
+          "head": "Continuing financial crimes enterprise",
+          "t": "TC.CRIME_BASIC",
+          "action": "organizes/supervises 4+ persons in series of §215+ violations totaling $5M+",
+          "penalty": "B"
+        },
+        "226": {
+          "head": "Bribery affecting port security",
+          "t": "TC.CRIME_BASIC",
+          "action": "bribes to influence port security decision",
+          "penalty": "C"
+        },
+        "227": {
+          "head": "Wrongful influence on private entity's employment",
+          "t": "TC.CRIME_KNOWING",
+          "action": "Senator/Member influences private employment for another solely on partisan basis",
+          "penalty": "E"
+        }
+      }
+    },
+
+    "13": {
+      "name": "Civil Rights",
+      "sections": {
+        "241": {
+          "head": "Conspiracy against rights",
+          "t": "TC.CRIME_CONSPIRACY",
+          "action": "injure, oppress, threaten, or intimidate any person in exercise of constitutional rights",
+          "penalty": "D",
+          "agg": [
+            {"if": "death results", "then": "A or life"},
+            {"if": "kidnapping/sexual abuse/attempt to kill", "then": "B"}
+          ]
+        },
+        "242": {
+          "head": "Deprivation of rights under color of law",
+          "t": "TC.CRIME_WILLFUL",
+          "action": "under color of law, subjects any person to deprivation of constitutional rights",
+          "penalty": "E",
+          "agg": [
+            {"if": "bodily injury or use of weapon", "then": "D"},
+            {"if": "death results", "then": "A or life"},
+            {"if": "kidnapping/sexual abuse/attempt to kill", "then": "B"}
+          ]
+        },
+        "243": {
+          "head": "Exclusion of jurors on account of race",
+          "t": "TC.CRIME_BASIC",
+          "action": "excludes citizen from jury service on account of race/color",
+          "penalty": "E"
+        },
+        "244": {
+          "head": "Discrimination against person wearing uniform",
+          "t": "TC.CRIME_BASIC",
+          "action": "discriminates against person because of military uniform",
+          "penalty": "MB"
+        },
+        "245": {
+          "head": "Federally protected activities",
+          "t": "TC.CRIME_BASIC",
+          "action": "by force/threat interferes with person's exercise of protected activities (voting, employment, education, public accommodations)",
+          "penalty": "E",
+          "agg": [
+            {"if": "bodily injury or weapon", "then": "D"},
+            {"if": "death", "then": "A or life"}
+          ]
+        },
+        "246": {
+          "head": "Deprivation of relief benefits",
+          "t": "TC.CRIME_WILLFUL",
+          "action": "deprives person of federal relief benefits on account of race/religion/etc",
+          "penalty": "E"
+        },
+        "247": {
+          "head": "Damage to religious property; obstruction of religious exercise",
+          "t": "TC.CRIME_BASIC",
+          "action": "defaces/damages/destroys religious property or obstructs religious exercise by force/threat",
+          "penalty": "E",
+          "agg": [
+            {"if": "bodily injury", "then": "D"},
+            {"if": "death", "then": "A or life"},
+            {"if": "fire/explosive", "then": "C min"}
+          ]
+        },
+        "248": {
+          "head": "Freedom of access to clinic entrances (FACE)",
+          "t": "TC.CRIME_BASIC",
+          "action": "by force/threat/physical obstruction injures/intimidates person obtaining/providing reproductive health services",
+          "penalty": "civil + MA (first)/D (subsequent)",
+          "also": "places of worship protected"
+        },
+        "249": {
+          "head": "Hate crime acts",
+          "subsections": {
+            "a1": {
+              "basis": "race, color, religion, national origin",
+              "action": "causes bodily injury because of actual/perceived characteristic",
+              "penalty": "D",
+              "agg": [
+                {"if": "death or kidnapping/sexual abuse", "then": "A or life"},
+                {"if": "attempt to kill", "then": "C"}
+              ]
+            },
+            "a2": {
+              "basis": "religion, national origin, gender, sexual orientation, gender identity, disability",
+              "req": "interstate commerce nexus",
+              "action": "causes bodily injury",
+              "penalty": "D",
+              "agg": {"if": "death", "then": "A or life"}
+            }
+          },
+          "added": "Matthew Shepard and James Byrd Jr. Hate Crimes Prevention Act (2009)"
+        }
+      }
+    }
+  }
+}

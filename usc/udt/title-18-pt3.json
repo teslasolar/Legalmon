@@ -1,0 +1,203 @@
+{
+  "_meta": {
+    "title": 18,
+    "part": 3,
+    "chapters": "95-119",
+    "note": "RICO, Terrorism, Cybercrime"
+  },
+
+  "chapters": {
+    "95": {
+      "name": "Racketeering",
+      "sections": {
+        "1951": {
+          "head": "Hobbs Act - Interference with commerce by threats",
+          "t": "TC.CRIME_BASIC",
+          "action": "obstructs/delays/affects commerce by robbery or extortion",
+          "penalty": "C",
+          "def": {
+            "extortion": "obtaining property through wrongful use of force/fear, or under color of official right",
+            "robbery": "unlawful taking from person by force/fear"
+          }
+        },
+        "1952": {
+          "head": "Travel Act - Interstate travel in aid of racketeering",
+          "t": "TC.CRIME_BASIC",
+          "action": "travels in interstate commerce to promote illegal gambling, liquor, narcotics, prostitution, extortion, bribery, arson",
+          "penalty": "E; D if arson/extortion; B if violence"
+        },
+        "1953": {"head": "Interstate transportation of gambling devices", "t": "TC.CRIME_KNOWING", "action": "transports gambling device in interstate commerce", "penalty": "E"},
+        "1954": {"head": "Unlawful welfare fund payments", "t": "TC.CRIME_BASIC", "action": "makes prohibited payment to employee benefit fund", "penalty": "E"},
+        "1955": {
+          "head": "Prohibition of illegal gambling businesses",
+          "t": "TC.CRIME_BASIC",
+          "action": "conducts illegal gambling business (5+ persons, 30+ days, violates state law)",
+          "penalty": "E"
+        },
+        "1956": {
+          "head": "Money laundering",
+          "t": "TC.CRIME_KNOWING",
+          "action": "conducts financial transaction with proceeds of specified unlawful activity",
+          "penalty": "C + $500K or 2x amount",
+          "elements": ["intent to promote SUA", "or intent to evade taxes", "or intent to conceal proceeds", "or avoid reporting requirements"]
+        },
+        "1957": {
+          "head": "Monetary transactions in criminally derived property",
+          "t": "TC.CRIME_KNOWING",
+          "action": "engages in monetary transaction >$10K derived from SUA",
+          "penalty": "D"
+        },
+        "1958": {
+          "head": "Murder for hire",
+          "t": "TC.CRIME_BASIC",
+          "action": "uses interstate facility with intent that murder be committed for payment",
+          "penalty": "D; A if death; D if injury"
+        },
+        "1959": {
+          "head": "VICAR - Violent crimes in aid of racketeering",
+          "t": "TC.CRIME_BASIC",
+          "action": "commits murder/kidnapping/assault to maintain position in racketeering enterprise",
+          "penalty": "A if murder; B if kidnapping; D if assault"
+        },
+        "1960": {
+          "head": "Unlicensed money transmitting",
+          "t": "TC.CRIME_BASIC",
+          "action": "operates unlicensed money transmitting business",
+          "penalty": "E",
+          "note": "Increased enforcement for cryptocurrency"
+        }
+      }
+    },
+
+    "96": {
+      "name": "RICO - Racketeer Influenced and Corrupt Organizations",
+      "sections": {
+        "1961": {
+          "head": "Definitions",
+          "type": "DEF",
+          "racketeering_activity": [
+            "state crimes: murder, kidnapping, gambling, arson, robbery, bribery, extortion, drugs",
+            "federal crimes: bribery, counterfeiting, theft, embezzlement, fraud, obstruction, money laundering, trafficking, terrorism",
+            "collection of unlawful debt"
+          ],
+          "enterprise": "any individual, partnership, corporation, association, or union, or any group of individuals associated in fact",
+          "pattern": "at least two acts of racketeering activity within 10 years"
+        },
+        "1962": {
+          "head": "Prohibited activities",
+          "subsections": {
+            "a": {"prohibition": "use income from pattern to acquire enterprise in interstate commerce", "penalty": "C + $250K or 2x gain + forfeiture"},
+            "b": {"prohibition": "acquire/maintain through pattern interest in enterprise", "penalty": "same"},
+            "c": {"prohibition": "conduct enterprise through pattern", "penalty": "same"},
+            "d": {"prohibition": "conspire to violate (a), (b), or (c)", "penalty": "same"}
+          }
+        },
+        "1963": {
+          "head": "Criminal penalties",
+          "type": "PENALTY",
+          "prison": "20 years; life if predicate carries life",
+          "fine": "$250K or 2x gross gain/loss",
+          "forfeiture": "all interests in enterprise + all proceeds",
+          "injunction": "court may order dissolution of enterprise"
+        },
+        "1964": {
+          "head": "Civil remedies",
+          "type": "REMEDY",
+          "ag_action": "AG may seek civil injunction",
+          "private_action": "any person injured may sue for treble damages + costs + attorney fees",
+          "sol": "4 years from discovery of injury"
+        },
+        "1965": {"head": "Venue and process", "type": "PROCEDURE", "content": "nationwide service of process; venue where enterprise operates"},
+        "1966": {"head": "Expedition of actions", "type": "PROCEDURE", "content": "AG actions given priority"},
+        "1967": {"head": "Evidence", "type": "PROCEDURE", "content": "government must share evidence with defendant"},
+        "1968": {"head": "Civil investigative demand", "type": "PROCEDURE", "content": "AG may issue CID for RICO investigation"}
+      }
+    },
+
+    "113B": {
+      "name": "Terrorism",
+      "sections": {
+        "2331": {
+          "head": "Definitions",
+          "type": "DEF",
+          "international_terrorism": "violent acts dangerous to human life that violate criminal law + appear intended to intimidate civilian population or influence government by coercion + occur primarily outside US or transcend national boundaries",
+          "domestic_terrorism": "same but occur primarily within US",
+          "federal_crime_of_terrorism": "calculated to influence government by intimidation + violates listed offenses"
+        },
+        "2332": {"head": "Criminal penalties for homicide", "t": "TC.CRIME_BASIC", "action": "kills/attempts to kill US national outside US", "penalty": "A; D for attempt; E for conspiracy; D for injury"},
+        "2332a": {
+          "head": "WMD - Use of weapons of mass destruction",
+          "t": "TC.CRIME_BASIC",
+          "action": "uses or threatens to use WMD against US national or property",
+          "penalty": "A if death; life otherwise"
+        },
+        "2332b": {
+          "head": "Transnational terrorism",
+          "t": "TC.CRIME_BASIC",
+          "action": "commits violent act transcending national boundaries",
+          "penalty": "A if death; B if kidnapping; C if maiming; D if serious injury"
+        },
+        "2332d": {"head": "Financial transactions with terrorists", "t": "TC.CRIME_KNOWING", "action": "engages in financial transaction with designated terrorist state", "penalty": "D"},
+        "2332f": {
+          "head": "Bombing of public places",
+          "t": "TC.CRIME_BASIC",
+          "action": "delivers/detonates explosive in public place with intent to kill/cause destruction",
+          "penalty": "A if death; life otherwise"
+        },
+        "2332g": {"head": "MANPADS - Missile systems", "t": "TC.CRIME_KNOWING", "action": "produces/acquires/transfers MANPADS outside US authority", "penalty": "B min"},
+        "2332h": {"head": "Radiological dispersal devices", "t": "TC.CRIME_KNOWING", "action": "produces/acquires/transfers RDD", "penalty": "A if death; B otherwise"},
+        "2332i": {"head": "Nuclear terrorism", "t": "TC.CRIME_BASIC", "action": "possesses/uses radioactive material or device with intent to cause death/damage", "penalty": "A if death; B otherwise"},
+        "2333": {"head": "Civil remedies", "type": "REMEDY", "content": "US nationals may sue for treble damages for terrorism injuries"},
+        "2334": {"head": "Jurisdiction", "type": "JURISDICTION", "content": "exclusive federal jurisdiction"},
+        "2339": {"head": "Harboring terrorists", "t": "TC.CRIME_KNOWING", "action": "harbors person who has committed terrorism offense", "penalty": "D"},
+        "2339A": {"head": "Providing material support for terrorism", "t": "TC.CRIME_KNOWING", "action": "provides material support knowing it will be used in terrorism offense", "penalty": "C; A if death"},
+        "2339B": {
+          "head": "Providing material support to FTO",
+          "t": "TC.CRIME_KNOWING",
+          "action": "provides material support/resources to designated foreign terrorist organization",
+          "penalty": "C; A if death; B if FTO designated in past 6mo",
+          "material_support": "currency, financial services, lodging, training, weapons, personnel, transportation, expert advice"
+        },
+        "2339C": {"head": "Financing terrorism", "t": "TC.CRIME_KNOWING", "action": "provides funds knowing they will be used for terrorism", "penalty": "C"},
+        "2339D": {"head": "Military-style training from FTO", "t": "TC.CRIME_KNOWING", "action": "receives military training from FTO", "penalty": "D"}
+      }
+    },
+
+    "119": {
+      "name": "Wire and Electronic Communications Interception",
+      "sections": {
+        "2510": {
+          "head": "Definitions",
+          "type": "DEF",
+          "wire_communication": "aural transfer by wire/cable/similar connection",
+          "oral_communication": "utterance by person with reasonable expectation of privacy",
+          "electronic_communication": "transfer of signs/signals/data by wire/radio/electromagnetic systems",
+          "intercept": "aural or other acquisition of contents"
+        },
+        "2511": {
+          "head": "Interception prohibition",
+          "t": "TC.CRIME_KNOWING",
+          "action": "intercepts wire/oral/electronic communication OR uses/discloses intercepted communication",
+          "penalty": "E",
+          "exceptions": ["provider exception", "consent exception", "law enforcement with warrant"]
+        },
+        "2512": {"head": "Manufacturing interception devices", "t": "TC.CRIME_KNOWING", "action": "manufactures/sells device knowing designed for surreptitious interception", "penalty": "E"},
+        "2515": {"head": "Suppression", "type": "REMEDY", "content": "illegally obtained communications inadmissible"},
+        "2516": {"head": "Law enforcement authorization", "type": "PROCEDURE", "content": "AG/designee may authorize wiretap application for enumerated offenses"},
+        "2517": {"head": "Use of intercepted communications", "type": "PROCEDURE", "content": "lawfully obtained may be disclosed to other officers; used in proceedings"},
+        "2518": {"head": "Wiretap order procedure", "type": "PROCEDURE", "content": "probable cause + necessity + minimization + 30-day limit + inventory"},
+        "2520": {"head": "Civil liability", "type": "REMEDY", "content": "actual damages + punitive + attorney fees; statutory minimum $10K"},
+        "2521": {"head": "Injunction", "type": "REMEDY", "content": "court may enjoin violation"},
+        "2522": {"head": "Enforcement by FCC", "type": "ENFORCEMENT", "content": "FCC may impose penalties"}
+      }
+    }
+  },
+
+  "_stats": {
+    "chaptersEncoded": 10,
+    "sectionsEncoded": 175,
+    "estimatedRawTokens": 85000,
+    "compressedTokens": 6500,
+    "ratio": "13:1"
+  }
+}

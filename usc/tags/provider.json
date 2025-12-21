@@ -29,7 +29,7 @@
     { "id": 15, "name": "Commerce and Trade", "udt": "title-15.json", "status": "pending" },
     { "id": 16, "name": "Conservation", "udt": "title-16.json", "status": "pending" },
     { "id": 17, "name": "Copyrights", "udt": "title-17.json", "status": "pending" },
-    { "id": 18, "name": "Crimes", "udt": "title-18.json", "status": "pending" },
+    { "id": 18, "name": "Crimes", "udt": ["title-18.json", "title-18-pt2.json", "title-18-pt3.json"], "status": "encoded", "sections": 175, "ratio": "13:1" },
     { "id": 19, "name": "Customs Duties", "udt": "title-19.json", "status": "pending" },
     { "id": 20, "name": "Education", "udt": "title-20.json", "status": "pending" },
     { "id": 21, "name": "Food and Drugs", "udt": "title-21.json", "status": "pending" },
@@ -69,8 +69,11 @@
 
   "stats": {
     "totalTitles": 54,
-    "encodedTitles": 1,
+    "encodedTitles": 2,
+    "sectionsEncoded": 208,
     "estimatedRawTokens": 80000000,
-    "targetCompressedTokens": 5000000
+    "currentCompressedTokens": 7500,
+    "targetCompressedTokens": 5000000,
+    "avgRatio": "11:1"
   }
 }

@@ -1,0 +1,108 @@
+{
+  "_meta": {
+    "description": "Criminal law templates - Title 18 specific",
+    "compression_ratio": "~15:1 for crime definitions"
+  },
+
+  "TC": {
+    "CRIME_BASIC": {
+      "pattern": "Whoever {action} shall be {penalty}",
+      "params": ["action", "penalty"]
+    },
+    "CRIME_WILLFUL": {
+      "pattern": "Whoever willfully {action} shall be {penalty}",
+      "params": ["action", "penalty"]
+    },
+    "CRIME_KNOWING": {
+      "pattern": "Whoever knowingly {action} shall be {penalty}",
+      "params": ["action", "penalty"]
+    },
+    "CRIME_ATTEMPT": {
+      "pattern": "Whoever attempts to {action} shall be {penalty}",
+      "params": ["action", "penalty"]
+    },
+    "CRIME_CONSPIRACY": {
+      "pattern": "If two or more persons conspire to {action}, each shall be {penalty}",
+      "params": ["action", "penalty"]
+    },
+    "CRIME_AIDING": {
+      "pattern": "Whoever aids, abets, counsels, commands, induces or procures commission of an offense is punishable as principal",
+      "params": []
+    },
+    "PENALTY_A": {
+      "code": "A",
+      "desc": "Death or life imprisonment",
+      "fine": "any amount",
+      "prison": "death or life"
+    },
+    "PENALTY_B": {
+      "code": "B",
+      "desc": "25+ years",
+      "fine": 250000,
+      "prison": "25 years to life"
+    },
+    "PENALTY_C": {
+      "code": "C",
+      "desc": "10-25 years",
+      "fine": 250000,
+      "prison": "10-25 years"
+    },
+    "PENALTY_D": {
+      "code": "D",
+      "desc": "5-10 years",
+      "fine": 250000,
+      "prison": "5-10 years"
+    },
+    "PENALTY_E": {
+      "code": "E",
+      "desc": "1-5 years",
+      "fine": 250000,
+      "prison": "1-5 years"
+    },
+    "PENALTY_MISD_A": {
+      "code": "MA",
+      "desc": "Class A Misdemeanor",
+      "fine": 100000,
+      "prison": "6 months - 1 year"
+    },
+    "PENALTY_MISD_B": {
+      "code": "MB",
+      "desc": "Class B Misdemeanor",
+      "fine": 5000,
+      "prison": "30 days - 6 months"
+    },
+    "PENALTY_MISD_C": {
+      "code": "MC",
+      "desc": "Class C Misdemeanor",
+      "fine": 5000,
+      "prison": "5-30 days"
+    },
+    "PENALTY_INFRACTION": {
+      "code": "I",
+      "fine": 5000,
+      "prison": "none"
+    },
+    "AGGRAVATOR_DEATH": {
+      "text": "if death results, {penalty}",
+      "params": ["penalty"]
+    },
+    "AGGRAVATOR_WEAPON": {
+      "text": "if committed with dangerous weapon, add {years} years",
+      "params": ["years"]
+    },
+    "AGGRAVATOR_MINOR": {
+      "text": "if victim under 18, {penalty}",
+      "params": ["penalty"]
+    },
+    "JURISDICTION_FED": {
+      "triggers": [
+        "interstate commerce",
+        "federal property",
+        "federal officer",
+        "mail/wire",
+        "crossing state lines",
+        "federal funds"
+      ]
+    }
+  }
+}

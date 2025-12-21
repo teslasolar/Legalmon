@@ -1,0 +1,260 @@
+{
+  "_meta": {
+    "title": 18,
+    "part": 2,
+    "chapters": "25-77",
+    "note": "Continuation of Title 18 encoding"
+  },
+
+  "chapters": {
+    "25": {
+      "name": "Counterfeiting and Forgery",
+      "sections": {
+        "470": {"head": "Counterfeit acts abroad", "t": "TC.CRIME_BASIC", "action": "manufactures/possesses counterfeit obligations outside US with intent to bring into US", "penalty": "C"},
+        "471": {"head": "Obligations of United States", "t": "TC.CRIME_BASIC", "action": "falsely makes, forges, counterfeits US obligation or security", "penalty": "C"},
+        "472": {"head": "Uttering counterfeit obligations", "t": "TC.CRIME_KNOWING", "action": "utters/passes counterfeit US obligation", "penalty": "C"},
+        "473": {"head": "Dealing in counterfeit obligations", "t": "TC.CRIME_BASIC", "action": "buys, sells, exchanges, transfers counterfeit obligations", "penalty": "D"},
+        "474": {"head": "Counterfeit plates/stones", "t": "TC.CRIME_BASIC", "action": "makes/possesses plate for counterfeiting", "penalty": "D"},
+        "478": {"head": "Foreign obligations", "t": "TC.CRIME_BASIC", "action": "counterfeits foreign obligation with intent to defraud", "penalty": "C"},
+        "484": {"head": "Stamps", "t": "TC.CRIME_BASIC", "action": "counterfeits postage/revenue stamps", "penalty": "E"},
+        "485": {"head": "Coins", "t": "TC.CRIME_BASIC", "action": "falsely makes any coin resembling US coin", "penalty": "E"},
+        "486": {"head": "Uttering coins", "t": "TC.CRIME_KNOWING", "action": "utters counterfeit coin", "penalty": "E"},
+        "490": {"head": "Minor coins", "t": "TC.CRIME_BASIC", "action": "debases/mutilates coins", "penalty": "MB"},
+        "491": {"head": "Tokens falsely representing currency", "t": "TC.CRIME_BASIC", "action": "makes tokens resembling currency", "penalty": "E"},
+        "493": {"head": "Bank notes", "t": "TC.CRIME_BASIC", "action": "counterfeits bank notes", "penalty": "D"},
+        "494": {"head": "Contractors' bonds", "t": "TC.CRIME_BASIC", "action": "falsely makes contractor bid/performance bond", "penalty": "D"},
+        "500": {"head": "Money orders", "t": "TC.CRIME_BASIC", "action": "forges money order", "penalty": "E"},
+        "501": {"head": "Postage stamps", "t": "TC.CRIME_BASIC", "action": "forges postage stamps", "penalty": "E"},
+        "506": {"head": "Government seals", "t": "TC.CRIME_KNOWING", "action": "forges seal of agency/court", "penalty": "E"},
+        "510": {"head": "Treasury checks/bonds", "t": "TC.CRIME_BASIC", "action": "forges Treasury check/bond signature", "penalty": "D"},
+        "511": {"head": "VIN tampering", "t": "TC.CRIME_KNOWING", "action": "alters/removes VIN", "penalty": "E"},
+        "513": {"head": "Securities of states/organizations", "t": "TC.CRIME_BASIC", "action": "counterfeits state/corporate securities", "penalty": "D"},
+        "514": {"head": "Fictitious obligations", "t": "TC.CRIME_KNOWING", "action": "prints/possesses fictitious financial instruments", "penalty": "D + $250K"}
+      }
+    },
+
+    "31": {
+      "name": "Embezzlement and Theft",
+      "sections": {
+        "641": {"head": "Public money/property", "t": "TC.CRIME_BASIC", "action": "embezzles/steals public money/property", "penalty": "D if >$1000 else E"},
+        "642": {"head": "Tools for counterfeiting", "t": "TC.CRIME_BASIC", "action": "steals/embezzles counterfeiting tools from Mint", "penalty": "D"},
+        "643": {"head": "Accounting for public money", "t": "TC.CRIME_BASIC", "action": "officer fails to account/pay over public money", "penalty": "D + repayment"},
+        "644": {"head": "Banker receiving deposits", "t": "TC.CRIME_BASIC", "action": "banker receives deposit knowing insolvency", "penalty": "E"},
+        "649": {"head": "Custodian failing to deposit", "t": "TC.CRIME_BASIC", "action": "fails to deposit public funds within 3 days", "penalty": "fine + removal"},
+        "654": {"head": "Officer/employee of US", "t": "TC.CRIME_BASIC", "action": "officer embezzles property of US", "penalty": "D if >$1000 else E + disqualification"},
+        "656": {"head": "Bank officer theft", "t": "TC.CRIME_BASIC", "action": "bank officer/employee embezzles bank funds", "penalty": "D + $1M fine"},
+        "657": {"head": "Lending institution theft", "t": "TC.CRIME_BASIC", "action": "officer of lending institution embezzles funds", "penalty": "D + $1M fine"},
+        "659": {"head": "Interstate shipments", "t": "TC.CRIME_BASIC", "action": "steals from interstate shipment", "penalty": "D if >$1000 else E"},
+        "661": {"head": "Indian lands", "t": "TC.CRIME_BASIC", "action": "steals within Indian country", "penalty": "per value brackets"},
+        "662": {"head": "Receiving stolen property", "t": "TC.CRIME_KNOWING", "action": "receives property stolen from US", "penalty": "E"},
+        "663": {"head": "Theft of tribal funds", "t": "TC.CRIME_BASIC", "action": "embezzles tribal organization funds", "penalty": "E if >$100 else MB"},
+        "664": {"head": "Theft from employee benefit plans", "t": "TC.CRIME_BASIC", "action": "embezzles from ERISA plan", "penalty": "E"},
+        "665": {"head": "Theft from employment programs", "t": "TC.CRIME_BASIC", "action": "embezzles from federal employment program", "penalty": "E"},
+        "666": {"head": "Theft from programs receiving federal funds", "t": "TC.CRIME_BASIC", "action": "embezzles $5000+ from org receiving $10K+ federal funds", "penalty": "D + $250K"},
+        "667": {"head": "Theft of livestock", "t": "TC.CRIME_KNOWING", "action": "obtains/sells stolen livestock in interstate commerce", "penalty": "E"},
+        "668": {"head": "Theft of major artwork", "t": "TC.CRIME_BASIC", "action": "steals object of cultural heritage >$100K", "penalty": "D"},
+        "669": {"head": "Theft from healthcare programs", "t": "TC.CRIME_BASIC", "action": "embezzles from healthcare benefit program", "penalty": "D"},
+        "670": {"head": "Theft of medical products", "t": "TC.CRIME_KNOWING", "action": "steals medical products from interstate shipment", "penalty": "E; C if serious injury; B if death"}
+      }
+    },
+
+    "41": {
+      "name": "Extortion and Threats",
+      "sections": {
+        "871": {"head": "Threats against President", "t": "TC.CRIME_KNOWING", "action": "threatens to kill/kidnap/inflict harm on President/successors", "penalty": "E + Secret Service investigation"},
+        "872": {"head": "Extortion by officers", "t": "TC.CRIME_BASIC", "action": "federal officer extorts under color of office", "penalty": "E + removal"},
+        "873": {"head": "Blackmail", "t": "TC.CRIME_BASIC", "action": "demands money threatening to inform of violation", "penalty": "E"},
+        "874": {"head": "Kickbacks from public works", "t": "TC.CRIME_BASIC", "action": "induces kickback from public works employee", "penalty": "E"},
+        "875": {"head": "Interstate threats", "t": "TC.CRIME_BASIC", "action": "transmits in interstate commerce threat to kidnap/injure/demand ransom", "penalty": "E; C if ransom"},
+        "876": {"head": "Mailing threatening letters", "t": "TC.CRIME_KNOWING", "action": "mails communication threatening kidnapping/injury", "penalty": "E; D if extortion"},
+        "877": {"head": "Threatening from foreign country", "t": "TC.CRIME_BASIC", "action": "mails threatening letter from foreign country", "penalty": "E"},
+        "878": {"head": "Threats against foreign officials", "t": "TC.CRIME_KNOWING", "action": "threatens foreign official or family", "penalty": "E"},
+        "879": {"head": "Threats against former Presidents", "t": "TC.CRIME_KNOWING", "action": "threatens to kill former President or family", "penalty": "E"},
+        "880": {"head": "Receiving proceeds of extortion", "t": "TC.CRIME_KNOWING", "action": "receives money obtained through extortion in interstate commerce", "penalty": "E"}
+      }
+    },
+
+    "47": {
+      "name": "Fraud and False Statements",
+      "sections": {
+        "1001": {"head": "False statements", "t": "TC.CRIME_KNOWING", "action": "makes materially false statement to federal agency", "penalty": "E; D if terrorism"},
+        "1002": {"head": "Bank entries", "t": "TC.CRIME_BASIC", "action": "makes false bank entry", "penalty": "D"},
+        "1003": {"head": "Federal certificates", "t": "TC.CRIME_BASIC", "action": "makes false demand against US", "penalty": "D"},
+        "1005": {"head": "Bank entries/reports", "t": "TC.CRIME_BASIC", "action": "makes false bank entry/report", "penalty": "D + $1M"},
+        "1006": {"head": "Credit institution entries", "t": "TC.CRIME_BASIC", "action": "makes false credit union/S&L entry", "penalty": "D + $1M"},
+        "1007": {"head": "FDIC transactions", "t": "TC.CRIME_KNOWING", "action": "makes false statement for FDIC transaction", "penalty": "D + $1M"},
+        "1010": {"head": "HUD transactions", "t": "TC.CRIME_BASIC", "action": "makes false statement in HUD matter", "penalty": "E"},
+        "1014": {"head": "Bank fraud statements", "t": "TC.CRIME_KNOWING", "action": "makes false statement to obtain bank loan", "penalty": "D + $1M"},
+        "1015": {"head": "Immigration fraud", "t": "TC.CRIME_KNOWING", "action": "makes false statement in immigration matter", "penalty": "D"},
+        "1016": {"head": "Acknowledgment fraud", "t": "TC.CRIME_BASIC", "action": "notary makes false acknowledgment", "penalty": "E"},
+        "1017": {"head": "Government seals", "t": "TC.CRIME_BASIC", "action": "fraudulently uses government seal", "penalty": "E"},
+        "1018": {"head": "Official certificates", "t": "TC.CRIME_BASIC", "action": "makes false official certificate", "penalty": "E"},
+        "1020": {"head": "Highway projects", "t": "TC.CRIME_BASIC", "action": "makes false statement in highway contract", "penalty": "E"},
+        "1021": {"head": "Title records", "t": "TC.CRIME_BASIC", "action": "makes false entry in title record", "penalty": "E"},
+        "1027": {"head": "ERISA fraud", "t": "TC.CRIME_KNOWING", "action": "makes false statement in ERISA matter", "penalty": "E"},
+        "1028": {"head": "Identity fraud", "t": "TC.CRIME_KNOWING", "action": "produces/transfers false ID", "penalty": "E; D if facilitate crime; C if terrorism"},
+        "1028A": {"head": "Aggravated identity theft", "t": "TC.CRIME_BASIC", "action": "uses another's ID to commit felony", "penalty": "+2yr consecutive; +5yr if terrorism"},
+        "1029": {"head": "Access device fraud", "t": "TC.CRIME_KNOWING", "action": "produces/uses/trafficks counterfeit access devices", "penalty": "D; C if repeat"},
+        "1030": {"head": "Computer fraud", "t": "TC.CRIME_KNOWING", "action": "accesses protected computer without authorization", "penalty": "varies by subsection E-C"},
+        "1031": {"head": "Major fraud against US", "t": "TC.CRIME_KNOWING", "action": "defrauds US in contract >$1M", "penalty": "D + $10M"},
+        "1033": {"head": "Insurance fraud", "t": "TC.CRIME_KNOWING", "action": "makes false statement to insurance regulator", "penalty": "D + $50K"},
+        "1035": {"head": "Healthcare fraud statements", "t": "TC.CRIME_KNOWING", "action": "makes false statement in healthcare matter", "penalty": "E"},
+        "1036": {"head": "Government employee fraud", "t": "TC.CRIME_BASIC", "action": "fraudulently claims to be government employee for commercial purpose", "penalty": "E"},
+        "1037": {"head": "CAN-SPAM fraud", "t": "TC.CRIME_KNOWING", "action": "sends spam with materially false headers", "penalty": "E"},
+        "1038": {"head": "False terror threats", "t": "TC.CRIME_BASIC", "action": "makes false bomb/bio/chem/nuclear threat", "penalty": "E; D if serious injury; B if death"},
+        "1039": {"head": "Pretexting for phone records", "t": "TC.CRIME_KNOWING", "action": "obtains phone records through false pretenses", "penalty": "D"},
+        "1040": {"head": "Healthcare fraud", "t": "TC.CRIME_KNOWING", "action": "defrauds healthcare benefit program", "penalty": "D; C if injury; B if death"}
+      }
+    },
+
+    "51": {
+      "name": "Homicide",
+      "sections": {
+        "1111": {
+          "head": "Murder",
+          "type": "DEF+PENALTY",
+          "first_degree": {
+            "elements": ["premeditated", "or felony murder (arson, escape, murder, kidnapping, treason, espionage, sabotage, sexual abuse, child abuse, burglary, robbery)"],
+            "penalty": "A"
+          },
+          "second_degree": {
+            "elements": ["all other murder"],
+            "penalty": "life or any term of years"
+          }
+        },
+        "1112": {
+          "head": "Manslaughter",
+          "voluntary": {"elements": "upon sudden quarrel/heat of passion", "penalty": "C"},
+          "involuntary": {"elements": "unlawful act not amounting to felony OR lawful act without due caution", "penalty": "D; MA if fetus"}
+        },
+        "1113": {"head": "Attempt to murder", "t": "TC.CRIME_ATTEMPT", "action": "kill another", "penalty": "C"},
+        "1114": {"head": "Murder of federal officer", "t": "TC.CRIME_BASIC", "action": "kills federal officer/employee", "penalty": "A or life"},
+        "1116": {"head": "Murder of foreign official", "t": "TC.CRIME_BASIC", "action": "kills foreign official or family", "penalty": "A or life"},
+        "1117": {"head": "Conspiracy to murder", "t": "TC.CRIME_CONSPIRACY", "action": "commit murder in violation of this chapter", "penalty": "as for offense"},
+        "1118": {"head": "Murder by federal prisoner", "t": "TC.CRIME_BASIC", "action": "prisoner commits murder", "penalty": "A"},
+        "1119": {"head": "Murder of US national abroad", "t": "TC.CRIME_BASIC", "action": "national kills another national abroad", "penalty": "as §1111"},
+        "1120": {"head": "Murder by escaped prisoner", "t": "TC.CRIME_BASIC", "action": "escaped prisoner commits murder", "penalty": "A"},
+        "1121": {"head": "Murder of state officer assisting federal investigation", "t": "TC.CRIME_BASIC", "action": "kills state officer assisting federal investigation", "penalty": "A or life"},
+        "1122": {"head": "Infecting with HIV", "t": "TC.CRIME_KNOWING", "action": "donates blood/tissue knowing HIV positive", "penalty": "D; A if death"}
+      }
+    },
+
+    "63": {
+      "name": "Mail Fraud",
+      "sections": {
+        "1341": {
+          "head": "Frauds and swindles (Mail Fraud)",
+          "t": "TC.CRIME_BASIC",
+          "action": "devises scheme to defraud and uses mail in execution",
+          "penalty": "C; D if financial institution/disaster; +10yr if disaster"
+        },
+        "1342": {"head": "Fictitious name", "t": "TC.CRIME_BASIC", "action": "uses fictitious name in mail fraud", "penalty": "per §1341"},
+        "1343": {
+          "head": "Wire fraud",
+          "t": "TC.CRIME_BASIC",
+          "action": "devises scheme to defraud and uses wire/radio/TV in execution",
+          "penalty": "C; D if financial institution"
+        },
+        "1344": {
+          "head": "Bank fraud",
+          "t": "TC.CRIME_KNOWING",
+          "action": "executes scheme to defraud financial institution",
+          "penalty": "D + $1M"
+        },
+        "1345": {"head": "Injunctions", "type": "REMEDY", "content": "AG may seek injunction against fraud"},
+        "1346": {"head": "Scheme to defraud defined", "type": "DEF", "content": "includes scheme to deprive of intangible right of honest services"},
+        "1347": {
+          "head": "Healthcare fraud",
+          "t": "TC.CRIME_KNOWING",
+          "action": "executes scheme to defraud healthcare benefit program",
+          "penalty": "D; C if serious injury; B if death"
+        },
+        "1348": {
+          "head": "Securities fraud",
+          "t": "TC.CRIME_KNOWING",
+          "action": "executes scheme to defraud in connection with securities",
+          "penalty": "D"
+        },
+        "1349": {"head": "Attempt and conspiracy", "t": "TC.CRIME_ATTEMPT", "action": "violate this chapter", "penalty": "as for offense"},
+        "1350": {
+          "head": "SOX certification fraud",
+          "t": "TC.CRIME_KNOWING",
+          "action": "CEO/CFO certifies false SOX statement",
+          "penalty": "D; C if willful"
+        },
+        "1351": {"head": "Fraud in foreign labor contracting", "t": "TC.CRIME_KNOWING", "action": "defrauds worker about foreign labor contract terms", "penalty": "E"}
+      }
+    },
+
+    "73": {
+      "name": "Obstruction of Justice",
+      "sections": {
+        "1501": {"head": "Assault on process server", "t": "TC.CRIME_BASIC", "action": "assaults/resists/obstructs person serving process", "penalty": "E"},
+        "1502": {"head": "Resistance to extradition agent", "t": "TC.CRIME_BASIC", "action": "resists extradition agent", "penalty": "E"},
+        "1503": {"head": "Obstruction of court orders/jurors", "t": "TC.CRIME_BASIC", "action": "corruptly endeavors to influence/obstruct due administration of justice", "penalty": "D; C if physical force"},
+        "1504": {"head": "Influencing juror by writing", "t": "TC.CRIME_BASIC", "action": "attempts to influence juror by written communication", "penalty": "MB"},
+        "1505": {"head": "Obstruction of agency/Congress", "t": "TC.CRIME_BASIC", "action": "corruptly obstructs pending agency or congressional proceeding", "penalty": "E; D if physical force"},
+        "1506": {"head": "Theft of court records", "t": "TC.CRIME_BASIC", "action": "steals/alters court record", "penalty": "E"},
+        "1507": {"head": "Picketing court", "t": "TC.CRIME_BASIC", "action": "pickets near courthouse with intent to obstruct justice", "penalty": "E"},
+        "1508": {"head": "Recording jury deliberations", "t": "TC.CRIME_BASIC", "action": "records jury deliberations", "penalty": "MB"},
+        "1509": {"head": "Obstruction of court orders", "t": "TC.CRIME_BASIC", "action": "willfully disobeys court order re: civil rights", "penalty": "E"},
+        "1510": {"head": "Obstruction of criminal investigation", "t": "TC.CRIME_BASIC", "action": "endeavors to prevent communication to federal investigator", "penalty": "E"},
+        "1511": {"head": "Obstruction of state gambling investigation", "t": "TC.CRIME_BASIC", "action": "obstructs state gambling investigation", "penalty": "E"},
+        "1512": {
+          "head": "Tampering with witness/evidence",
+          "t": "TC.CRIME_KNOWING",
+          "action": "kills/threatens/corruptly persuades witness or destroys evidence",
+          "penalty": "D; B if death; C if attempt to kill; D if bodily force"
+        },
+        "1513": {"head": "Retaliation against witness", "t": "TC.CRIME_KNOWING", "action": "retaliates against witness/informant", "penalty": "D; B if bodily injury; A if death"},
+        "1514": {"head": "Civil restraining order", "type": "REMEDY", "content": "court may issue protective order for witnesses"},
+        "1514A": {"head": "SOX whistleblower protection", "type": "PROTECTION", "content": "prohibits retaliation against securities fraud whistleblowers"},
+        "1515": {"head": "Definitions for chapter", "type": "DEF", "content": "defines 'official proceeding', 'misleading conduct', 'corruptly'"},
+        "1516": {"head": "Obstruction of federal audit", "t": "TC.CRIME_BASIC", "action": "obstructs federal auditor", "penalty": "E"},
+        "1517": {"head": "Obstruction of bank examination", "t": "TC.CRIME_KNOWING", "action": "obstructs bank examination", "penalty": "E"},
+        "1518": {"head": "Obstruction of healthcare investigation", "t": "TC.CRIME_KNOWING", "action": "obstructs healthcare offense investigation", "penalty": "E; D if bodily injury"},
+        "1519": {"head": "Destruction of records (SOX)", "t": "TC.CRIME_KNOWING", "action": "destroys/alters records to obstruct federal investigation", "penalty": "C"},
+        "1520": {"head": "Destruction of audit records", "t": "TC.CRIME_KNOWING", "action": "auditor destroys audit papers <5yr", "penalty": "D"},
+        "1521": {"head": "Retaliating against federal judge", "t": "TC.CRIME_KNOWING", "action": "files false lien against federal judge", "penalty": "D"}
+      }
+    },
+
+    "77": {
+      "name": "Peonage, Slavery, and Trafficking",
+      "sections": {
+        "1581": {"head": "Peonage", "t": "TC.CRIME_BASIC", "action": "holds person in peonage", "penalty": "C"},
+        "1582": {"head": "Slave vessels", "t": "TC.CRIME_BASIC", "action": "fits out vessel for slave trade", "penalty": "B"},
+        "1583": {"head": "Enticement into slavery", "t": "TC.CRIME_BASIC", "action": "kidnaps/carries away person to be held in slavery", "penalty": "C; B if aggravated"},
+        "1584": {"head": "Involuntary servitude", "t": "TC.CRIME_KNOWING", "action": "holds person in involuntary servitude", "penalty": "C; B if death/kidnapping/sexual abuse"},
+        "1585": {"head": "Seizure of slaves", "t": "TC.CRIME_BASIC", "action": "seizes person on high seas to be held as slave", "penalty": "B"},
+        "1586": {"head": "Service on slave vessel", "t": "TC.CRIME_BASIC", "action": "serves on slave vessel", "penalty": "E"},
+        "1587": {"head": "Possession of slaves on vessel", "t": "TC.CRIME_BASIC", "action": "holds slaves aboard vessel", "penalty": "C"},
+        "1588": {"head": "Transportation of slaves", "t": "TC.CRIME_BASIC", "action": "transports slaves", "penalty": "D"},
+        "1589": {
+          "head": "Forced labor",
+          "t": "TC.CRIME_KNOWING",
+          "action": "provides/obtains labor by force, threat, abuse of law, or scheme causing belief of harm",
+          "penalty": "C; B if death/kidnapping/sexual abuse"
+        },
+        "1590": {
+          "head": "Trafficking in persons",
+          "t": "TC.CRIME_KNOWING",
+          "action": "recruits/transports/harbors person knowing force/fraud will be used",
+          "penalty": "C; B if aggravated"
+        },
+        "1591": {
+          "head": "Sex trafficking of children or by force",
+          "t": "TC.CRIME_KNOWING",
+          "action": "recruits/transports/harbors person for commercial sex by force/fraud or if <18",
+          "penalty": "B min; A if <14 or force"
+        },
+        "1592": {"head": "Document servitude", "t": "TC.CRIME_KNOWING", "action": "destroys/conceals documents to maintain trafficking", "penalty": "E"},
+        "1593": {"head": "Mandatory restitution", "type": "REMEDY", "content": "victim entitled to full restitution"},
+        "1594": {"head": "Attempt and conspiracy", "t": "TC.CRIME_ATTEMPT", "action": "violate this chapter", "penalty": "as for offense"},
+        "1595": {"head": "Civil remedy", "type": "REMEDY", "content": "victim may bring civil action; 10yr SOL"},
+        "1596": {"head": "Extraterritorial jurisdiction", "type": "JURISDICTION", "content": "applies to conduct outside US by US persons/residents"},
+        "1597": {"head": "Immigration benefit fraud", "t": "TC.CRIME_KNOWING", "action": "obtains immigration benefit for trafficking victim", "penalty": "C"}
+      }
+    }
+  }
+}
