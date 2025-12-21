@@ -1,0 +1,46 @@
+{
+  "id": "brown-v-board",
+  "name": "Brown v. Board of Education",
+  "year": 1954,
+  "citation": "347 U.S. 483",
+  "court": "Supreme Court of the United States",
+  "significance": "Ended racial segregation in public schools",
+
+  "parties": {
+    "petitioner": {
+      "name": "Oliver Brown et al.",
+      "represented_by": "Thurgood Marshall, NAACP Legal Defense Fund",
+      "claim": "Segregated schools violate the Equal Protection Clause"
+    },
+    "respondent": {
+      "name": "Board of Education of Topeka",
+      "represented_by": "State of Kansas",
+      "defense": "Separate but equal facilities satisfy the Constitution"
+    }
+  },
+
+  "background": "Linda Brown, a Black third-grader, had to walk a mile through a railroad switchyard to get to her segregated school, while a white school was only seven blocks away. Her father, Oliver Brown, joined a class action lawsuit challenging Kansas's segregation laws.",
+
+  "issues": [
+    "Does segregation of public schools solely on the basis of race violate the Equal Protection Clause of the Fourteenth Amendment?"
+  ],
+
+  "holdings": [
+    "Separate educational facilities are inherently unequal",
+    "Racial segregation in public schools violates the Equal Protection Clause",
+    "Plessy v. Ferguson (1896) is overruled in the context of public education"
+  ],
+
+  "vote": {
+    "majority": 9,
+    "dissent": 0,
+    "opinion_author": "Chief Justice Earl Warren"
+  },
+
+  "legacy": [
+    "Sparked the Civil Rights Movement",
+    "Led to desegregation of all public facilities",
+    "Overturned 'separate but equal' doctrine",
+    "Thurgood Marshall later became first Black Supreme Court Justice"
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "case_legalmon": {
+    "brown-petitioner": {
+      "name": "BROWN",
+      "fullName": "Equal Protection Champion",
+      "type": "CIVIL",
+      "sprite": "🦁",
+      "level": 45,
+      "statute": {
+        "title": "U.S. Constitution",
+        "section": "Fourteenth Amendment, § 1",
+        "text": "No State shall... deny to any person within its jurisdiction the equal protection of the laws."
+      },
+      "stats": {
+        "standing": 100,
+        "argument": 95,
+        "defense": 80,
+        "speed": 85
+      },
+      "moves": [
+        {
+          "id": "equal-protection",
+          "name": "Equal Protection Strike",
+          "type": "CIVIL",
+          "power": 90,
+          "accuracy": 95,
+          "statute": "14th Amend. § 1",
+          "description": "No state shall deny equal protection of the laws",
+          "icon": "⚡"
+        },
+        {
+          "id": "psychological-harm",
+          "name": "Doll Test Evidence",
+          "type": "CIVIL",
+          "power": 85,
+          "accuracy": 100,
+          "statute": "Kenneth Clark Study",
+          "description": "Segregation generates feelings of inferiority",
+          "icon": "🎭"
+        },
+        {
+          "id": "inherent-inequality",
+          "name": "Inherent Inequality",
+          "type": "CONSTITUTIONAL",
+          "power": 95,
+          "accuracy": 90,
+          "statute": "Equal Protection",
+          "description": "Separate facilities are inherently unequal",
+          "icon": "💔"
+        },
+        {
+          "id": "education-right",
+          "name": "Right to Education",
+          "type": "CIVIL",
+          "power": 80,
+          "accuracy": 100,
+          "statute": "State Law",
+          "description": "Education is a right which must be available to all on equal terms",
+          "icon": "📚"
+        }
+      ]
+    },
+
+    "board-respondent": {
+      "name": "BOARD",
+      "fullName": "Separate But Equal",
+      "type": "ADMINISTRATIVE",
+      "sprite": "🐍",
+      "level": 40,
+      "statute": {
+        "title": "Plessy v. Ferguson",
+        "section": "163 U.S. 537 (1896)",
+        "text": "Laws permitting, and even requiring, separation of the races... do not necessarily imply the inferiority of either race."
+      },
+      "stats": {
+        "standing": 85,
+        "argument": 70,
+        "defense": 90,
+        "speed": 60
+      },
+      "moves": [
+        {
+          "id": "plessy-precedent",
+          "name": "Plessy Precedent",
+          "type": "CIVIL",
+          "power": 75,
+          "accuracy": 85,
+          "statute": "163 U.S. 537",
+          "description": "Separate but equal has been law for 58 years",
+          "icon": "📜"
+        },
+        {
+          "id": "states-rights",
+          "name": "States' Rights",
+          "type": "ADMINISTRATIVE",
+          "power": 70,
+          "accuracy": 90,
+          "statute": "10th Amendment",
+          "description": "Education is a state matter, not federal",
+          "icon": "🏛️"
+        },
+        {
+          "id": "equal-facilities",
+          "name": "Equal Facilities",
+          "type": "ADMINISTRATIVE",
+          "power": 60,
+          "accuracy": 80,
+          "statute": "Plessy Doctrine",
+          "description": "Our schools for colored children are equal",
+          "icon": "🏫"
+        },
+        {
+          "id": "stare-decisis",
+          "name": "Stare Decisis",
+          "type": "CIVIL",
+          "power": 65,
+          "accuracy": 95,
+          "statute": "Legal Doctrine",
+          "description": "Courts should respect established precedent",
+          "icon": "⚖️"
+        }
+      ]
+    },
+
+    "warren-court": {
+      "name": "WARREN COURT",
+      "fullName": "Chief Justice Earl Warren",
+      "type": "CONSTITUTIONAL",
+      "sprite": "⚖️",
+      "level": 60,
+      "statute": {
+        "title": "U.S. Constitution",
+        "section": "Fourteenth Amendment",
+        "text": "All persons born or naturalized in the United States... are citizens of the United States and of the State wherein they reside."
+      },
+      "stats": {
+        "standing": 100,
+        "argument": 100,
+        "defense": 100,
+        "speed": 90
+      },
+      "moves": [
+        {
+          "id": "unanimous-ruling",
+          "name": "Unanimous Decision",
+          "type": "CONSTITUTIONAL",
+          "power": 100,
+          "accuracy": 100,
+          "statute": "9-0 Vote",
+          "description": "THE LANDMARK: Separate is inherently unequal",
+          "icon": "🌟"
+        },
+        {
+          "id": "overturn-plessy",
+          "name": "Overturn Precedent",
+          "type": "CONSTITUTIONAL",
+          "power": 95,
+          "accuracy": 100,
+          "statute": "Plessy Overruled",
+          "description": "Plessy v. Ferguson has no place in public education",
+          "icon": "⚡"
+        }
+      ]
+    }
+  }
+}

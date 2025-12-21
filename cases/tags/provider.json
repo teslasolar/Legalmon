@@ -12,10 +12,18 @@
       "court": "Supreme Court",
       "significance": "Established judicial review",
       "path": "marbury-v-madison/case.json"
+    },
+    {
+      "id": "brown-v-board",
+      "name": "Brown v. Board of Education",
+      "year": 1954,
+      "citation": "347 U.S. 483",
+      "court": "Supreme Court",
+      "significance": "Ended racial segregation in schools",
+      "path": "brown-v-board/case.json"
     }
   ],
   "upcoming": [
-    "brown-v-board",
     "miranda-v-arizona",
     "roe-v-wade",
     "citizens-united"

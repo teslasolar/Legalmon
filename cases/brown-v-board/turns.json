@@ -1,0 +1,133 @@
+{
+  "replay": {
+    "title": "Brown v. Board of Education",
+    "narrator": "Chief Justice Earl Warren",
+    "combatants": {
+      "petitioner": "brown-petitioner",
+      "respondent": "board-respondent"
+    },
+
+    "opening": {
+      "scene": "Supreme Court, December 1952 - May 1954",
+      "text": "Thurgood Marshall, on behalf of Linda Brown and children across America, challenges the doctrine of 'separate but equal' that has segregated schools for 58 years."
+    },
+
+    "turns": [
+      {
+        "turn": 1,
+        "phase": "Opening Arguments",
+        "actor": "brown-petitioner",
+        "move": "equal-protection",
+        "narration": "BROWN used EQUAL PROTECTION STRIKE! 'Segregation stamps Black children with a badge of inferiority!'",
+        "statute_display": "14th Amend.: No state shall deny equal protection of the laws",
+        "damage": 15,
+        "move_icon": "⚡"
+      },
+      {
+        "turn": 2,
+        "phase": "Defense Response",
+        "actor": "board-respondent",
+        "move": "plessy-precedent",
+        "narration": "BOARD used PLESSY PRECEDENT! 'Separate but equal has been settled law since 1896!'",
+        "statute_display": "Plessy v. Ferguson, 163 U.S. 537 (1896)",
+        "damage": 10,
+        "move_icon": "📜"
+      },
+      {
+        "turn": 3,
+        "phase": "Evidence Presentation",
+        "actor": "brown-petitioner",
+        "move": "psychological-harm",
+        "narration": "BROWN used DOLL TEST EVIDENCE! Dr. Kenneth Clark's study showed Black children preferred white dolls - segregation damages self-esteem!",
+        "statute_display": "Social Science Evidence: Psychological harm to children",
+        "damage": 20,
+        "move_icon": "🎭"
+      },
+      {
+        "turn": 4,
+        "phase": "Defense Counter",
+        "actor": "board-respondent",
+        "move": "states-rights",
+        "narration": "BOARD used STATES' RIGHTS! 'Education has always been a state matter. The federal courts have no authority here!'",
+        "statute_display": "10th Amendment: Powers reserved to the States",
+        "damage": 8,
+        "move_icon": "🏛️"
+      },
+      {
+        "turn": 5,
+        "phase": "Rebuttal",
+        "actor": "brown-petitioner",
+        "move": "education-right",
+        "narration": "BROWN used RIGHT TO EDUCATION! 'Education is the most important function of state government. It must be available to ALL on equal terms!'",
+        "statute_display": "Education: Foundation of good citizenship",
+        "damage": 15,
+        "move_icon": "📚"
+      },
+      {
+        "turn": 6,
+        "phase": "Precedent Defense",
+        "actor": "board-respondent",
+        "move": "stare-decisis",
+        "narration": "BOARD used STARE DECISIS! 'To overturn 58 years of precedent would destabilize the entire legal system!'",
+        "statute_display": "Stare Decisis: Respect established precedent",
+        "damage": 5,
+        "move_icon": "⚖️"
+      },
+      {
+        "turn": 7,
+        "phase": "Critical Strike",
+        "actor": "brown-petitioner",
+        "move": "inherent-inequality",
+        "narration": "BROWN used INHERENT INEQUALITY! It's SUPER EFFECTIVE! 'Separate educational facilities are INHERENTLY UNEQUAL!'",
+        "statute_display": "14th Amendment: Equal Protection Clause",
+        "damage": 30,
+        "move_icon": "💔",
+        "critical": true
+      },
+      {
+        "turn": 8,
+        "phase": "Last Stand",
+        "actor": "board-respondent",
+        "move": "equal-facilities",
+        "narration": "BOARD used EQUAL FACILITIES... but it's not very effective. The argument rings hollow.",
+        "statute_display": "Plessy: Separate but equal",
+        "damage": 3,
+        "move_icon": "🏫"
+      },
+      {
+        "turn": 9,
+        "phase": "LANDMARK RULING",
+        "actor": "warren-court",
+        "move": "unanimous-ruling",
+        "narration": "WARREN COURT used UNANIMOUS DECISION! 'We conclude that in the field of public education, the doctrine of separate but equal has NO PLACE!'",
+        "statute_display": "RULING: Separate educational facilities are inherently unequal",
+        "damage": 50,
+        "move_icon": "🌟",
+        "landmark": true
+      },
+      {
+        "turn": 10,
+        "phase": "Precedent Overturned",
+        "actor": "warren-court",
+        "move": "overturn-plessy",
+        "narration": "WARREN COURT used OVERTURN PRECEDENT! Plessy v. Ferguson is OVERRULED! A new era of civil rights begins!",
+        "statute_display": "Plessy v. Ferguson (1896) OVERRULED",
+        "damage": 0,
+        "move_icon": "⚡",
+        "ruling": true
+      }
+    ],
+
+    "outcome": {
+      "winner": "brown-petitioner",
+      "decision": "9-0 for Brown",
+      "explanation": "The Supreme Court unanimously ruled that 'separate but equal' has no place in public education. Segregation violates the Equal Protection Clause.",
+      "legacy": [
+        "Overturned Plessy v. Ferguson (1896)",
+        "Sparked the modern Civil Rights Movement",
+        "Led to desegregation of all public facilities",
+        "Thurgood Marshall became first Black Supreme Court Justice (1967)"
+      ]
+    }
+  }
+}
