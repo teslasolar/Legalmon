@@ -768,11 +768,19 @@ function evolveLegalmon(legalmon) {
 
 function addBattleMessage(message, type = 'normal') {
     const messagesDiv = document.getElementById('battle-messages');
+    const logContainer = document.getElementById('battle-log');
     const msgEl = document.createElement('div');
-    msgEl.className = `battle-message ${type}`;
+    msgEl.className = `battle-message ${type} slide-in`;
     msgEl.textContent = message;
     messagesDiv.appendChild(msgEl);
-    messagesDiv.scrollTop = messagesDiv.scrollHeight;
+
+    // Scroll the log container to bottom with smooth animation
+    requestAnimationFrame(() => {
+        logContainer.scrollTo({
+            top: logContainer.scrollHeight,
+            behavior: 'smooth'
+        });
+    });
 }
 
 // ═══════════════════════════════════════════════════════════════
