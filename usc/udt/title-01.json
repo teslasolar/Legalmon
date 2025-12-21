@@ -1,0 +1,204 @@
+{
+  "_meta": {
+    "title": 1,
+    "name": "General Provisions",
+    "chapters": 3,
+    "sections": 8,
+    "rawTokens": 2500,
+    "compressedTokens": 450,
+    "ratio": "5.5:1"
+  },
+
+  "chapters": {
+    "1": {
+      "name": "Rules of Construction",
+      "sections": {
+        "1": {
+          "head": "Words denoting number, gender, and so forth",
+          "type": "DEF",
+          "content": [
+            {"rule": "plural_singular", "text": "words importing singular include plural and vice versa"},
+            {"rule": "gender", "text": "words importing masculine include feminine"},
+            {"rule": "person", "text": "'person' includes corporations, companies, associations, firms, partnerships, societies, joint stock companies, and individuals"},
+            {"rule": "officer", "text": "'officer' includes any $P.OFFICER authorized by law to perform duties"},
+            {"rule": "signature", "text": "'signature' includes mark when person cannot write"},
+            {"rule": "oath", "text": "'oath' includes affirmation; 'sworn' includes affirmed"},
+            {"rule": "writing", "text": "'writing' includes printing, typewriting, and electronic records"}
+          ]
+        },
+        "2": {
+          "head": "'County' as including 'parish', and so forth",
+          "type": "DEF",
+          "content": "'county' includes parish, or any other equivalent subdivision of a State or Territory"
+        },
+        "3": {
+          "head": "'Vessel' as including all means of water transportation",
+          "type": "DEF",
+          "content": "'vessel' includes every description of watercraft or other artificial contrivance used for transportation on water"
+        },
+        "4": {
+          "head": "'Vehicle' as including all means of land transportation",
+          "type": "DEF",
+          "content": "'vehicle' includes every description of carriage or other artificial contrivance used for transportation on land"
+        },
+        "5": {
+          "head": "'Company' or 'association' as including successors",
+          "type": "DEF",
+          "content": "'company' or 'association' includes successors and assigns of such company or association"
+        },
+        "6": {
+          "head": "Limitation of term 'products of American fisheries'",
+          "type": "DEF",
+          "content": "'products of American fisheries' applies only to those caught by American vessels in waters not foreign territorial",
+          "note": "Tariff-related definition"
+        },
+        "7": {
+          "head": "Definition of 'marriage' and 'spouse'",
+          "type": "DEF",
+          "status": "STRUCK",
+          "history": "Invalidated by Obergefell v. Hodges, 576 U.S. 644 (2015)",
+          "content": null
+        },
+        "8": {
+          "head": "'Person', 'human being', 'child', and 'individual'",
+          "type": "DEF",
+          "content": "In determining meaning of any Act of Congress, 'person', 'human being', 'child', or 'individual' includes every infant member of homo sapiens born alive at any stage of development",
+          "added": "PL 107-207 (2002)"
+        }
+      }
+    },
+
+    "2": {
+      "name": "Acts and Resolutions; Formalities of Enactment",
+      "sections": {
+        "101": {
+          "head": "Enacting clause",
+          "type": "FORM",
+          "content": "Enacting clause of all Acts: 'Be it enacted by the Senate and House of Representatives of the $P.USA in $P.CONG assembled'"
+        },
+        "102": {
+          "head": "Resolving clause",
+          "type": "FORM",
+          "content": "Resolving clause of all joint resolutions: 'Resolved by the Senate and House of Representatives of the $P.USA in $P.CONG assembled'"
+        },
+        "103": {
+          "head": "Enacting or resolving words after first section",
+          "type": "RULE",
+          "content": "No enacting/resolving words required after first section"
+        },
+        "104": {
+          "head": "Numbering of sections; single proposition",
+          "type": "RULE",
+          "content": "Each section shall be numbered; no section shall contain more than one subject clearly expressed in heading"
+        },
+        "105": {
+          "head": "Title of appropriation Acts",
+          "type": "RULE",
+          "content": "General appropriations Acts title format: 'Making appropriations for [dept] for fiscal year ending [date]'"
+        },
+        "106": {
+          "head": "Printing bills and joint resolutions",
+          "type": "PROC",
+          "content": "Bills/resolutions shall be printed in proper style upon introduction in either House"
+        },
+        "106a": {
+          "head": "Promulgation of laws",
+          "type": "PROC",
+          "content": "When bill signed by President or passed over veto, Archivist shall publish in Statutes at Large"
+        },
+        "106b": {
+          "head": "Amendments to Constitution",
+          "type": "PROC",
+          "content": "When amendment ratified, Archivist shall publish with certification and list of ratifying States"
+        },
+        "107": {
+          "head": "Parchment or paper for printing enrolled bills",
+          "type": "FORM",
+          "content": "Enrolled bills printed on parchment or paper as directed by Joint Committee on Printing"
+        },
+        "108": {
+          "head": "Repeal of repealing Act",
+          "type": "RULE",
+          "content": "Repeal of a repealing statute does not revive the originally repealed statute unless expressly provided"
+        },
+        "109": {
+          "head": "Repeal of statutes as affecting existing liabilities",
+          "type": "RULE",
+          "content": "Repeal does not affect prior accrued rights, penalties, or proceedings unless express provision"
+        },
+        "110": {
+          "head": "Saving clause for references",
+          "type": "RULE",
+          "content": "Reference to statute includes subsequent amendments unless clearly inapplicable"
+        },
+        "111": {
+          "head": "Repeals as evidence of prior law",
+          "type": "RULE",
+          "content": "Repeal of statute is not positive implication that prior statute existed"
+        },
+        "112": {
+          "head": "Statutes at Large; contents; evidence",
+          "type": "DEF",
+          "content": "Statutes at Large is legal evidence of laws, concurrent resolutions, treaties, and presidential proclamations"
+        },
+        "113": {
+          "head": "Public and private laws; publication",
+          "type": "PROC",
+          "content": "Laws shall be published as slip laws, then bound in Statutes at Large annually"
+        }
+      }
+    },
+
+    "3": {
+      "name": "Code of Laws of United States",
+      "sections": {
+        "201": {
+          "head": "Publication and distribution of Code",
+          "type": "PROC",
+          "content": "Office of Law Revision Counsel shall prepare and publish $P.USC in bound volumes every 6 years with cumulative supplements"
+        },
+        "202": {
+          "head": "Positive law; citation",
+          "type": "DEF",
+          "content": "Titles enacted as positive law are legal evidence; citation format: 'Title X, United States Code, section Y' or 'X U.S.C. § Y'"
+        },
+        "203": {
+          "head": "Titles positive law",
+          "type": "LIST",
+          "positive_law_titles": [1,3,4,5,9,10,11,13,14,17,18,23,28,31,32,35,36,37,38,39,40,41,44,46,49,51,52,54],
+          "note": "These titles have been enacted into positive law"
+        },
+        "204": {
+          "head": "Codes and Supplements prima facie evidence",
+          "type": "RULE",
+          "content": "$P.USC and Supplements are prima facie evidence of the law; positive law titles are legal evidence"
+        },
+        "205": {
+          "head": "Codes and Supplements prima facie the laws",
+          "type": "RULE",
+          "content": "Copies printed under authorization of LRC are competent evidence in all State and federal courts"
+        },
+        "211": {
+          "head": "Establishment of Office of Law Revision Counsel",
+          "type": "ORG",
+          "content": "Office of Law Revision Counsel established in House of Representatives; headed by Law Revision Counsel appointed by Speaker"
+        },
+        "212": {
+          "head": "Office functions",
+          "type": "ORG",
+          "duties": [
+            "prepare complete compilation of all laws",
+            "classify by subject and arrange into code",
+            "revise and reenact laws as positive law titles",
+            "develop publications with classified statutory law"
+          ]
+        },
+        "213": {
+          "head": "Detail of personnel from Government agencies",
+          "type": "AUTH",
+          "content": "Executive agencies may detail personnel to Office of LRC upon request"
+        }
+      }
+    }
+  }
+}

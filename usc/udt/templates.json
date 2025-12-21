@@ -1,0 +1,58 @@
+{
+  "_meta": {
+    "description": "Legal bytecode templates - common section patterns",
+    "compression_ratio": "~10:1 for matching patterns"
+  },
+
+  "T": {
+    "DEF": {
+      "pattern": "For purposes of this {scope}, the term '{term}' means {definition}",
+      "params": ["scope", "term", "definition"]
+    },
+    "PROHIBITION": {
+      "pattern": "It shall be unlawful for any {actor} to {action}",
+      "params": ["actor", "action"]
+    },
+    "REQUIREMENT": {
+      "pattern": "{actor} shall {action}",
+      "params": ["actor", "action"]
+    },
+    "PENALTY_FINE": {
+      "pattern": "shall be fined not more than ${amount}",
+      "params": ["amount"]
+    },
+    "PENALTY_PRISON": {
+      "pattern": "shall be imprisoned not more than {years} years",
+      "params": ["years"]
+    },
+    "PENALTY_BOTH": {
+      "pattern": "shall be fined under this title or imprisoned not more than {years} years, or both",
+      "params": ["years"]
+    },
+    "EXCEPTION": {
+      "pattern": "This section does not apply to {exception}",
+      "params": ["exception"]
+    },
+    "EFFECTIVE": {
+      "pattern": "This section takes effect on {date}",
+      "params": ["date"]
+    },
+    "AMENDMENT": {
+      "pattern": "Section {ref} is amended by {change}",
+      "params": ["ref", "change"]
+    },
+    "DELEGATION": {
+      "pattern": "The {official} may prescribe regulations to carry out this {scope}",
+      "params": ["official", "scope"]
+    },
+    "AUTHORIZATION": {
+      "pattern": "There are authorized to be appropriated ${amount} for {purpose}",
+      "params": ["amount", "purpose"]
+    },
+    "CROSS_REF": {
+      "pattern": "As used in {ref}",
+      "params": ["ref"],
+      "note": "Pointer to another section"
+    }
+  }
+}

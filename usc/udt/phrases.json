@@ -1,0 +1,40 @@
+{
+  "_meta": {
+    "description": "Common legal phrases compressed to tokens",
+    "usage": "Replace phrase with $P.KEY in section text"
+  },
+
+  "P": {
+    "USC": "United States Code",
+    "USA": "United States of America",
+    "GOVT": "Government of the United States",
+    "CONG": "Congress of the United States",
+    "PRES": "President of the United States",
+    "SCOTUS": "Supreme Court of the United States",
+    "FED": "Federal Government",
+    "STATE": "State or territory of the United States",
+    "AGENCY": "department, agency, or instrumentality",
+    "OFFICER": "officer or employee of the United States",
+    "PERSON": "individual, corporation, partnership, or other entity",
+    "CITIZEN": "citizen of the United States",
+    "NOTWITH": "Notwithstanding any other provision of law",
+    "EXCEPT": "except as otherwise provided",
+    "SUBJECT": "subject to the provisions of this",
+    "PURSUANT": "pursuant to regulations prescribed by",
+    "ACCORDANCE": "in accordance with",
+    "APPROPRIATE": "appropriate committees of Congress",
+    "SHALL": "shall be construed to",
+    "DEEMED": "shall be deemed to be",
+    "EFFECT": "shall have the force and effect of law",
+    "JURISDICTION": "jurisdiction of the United States",
+    "TERRITORY": "territory or possession of the United States",
+    "COMMERCE": "commerce among the several States",
+    "DUE_PROCESS": "due process of law",
+    "EQUAL_PROT": "equal protection of the laws",
+    "GOOD_FAITH": "in good faith",
+    "REASONABLE": "reasonable and necessary",
+    "DISCRETION": "in the discretion of",
+    "AUTHORIZED": "authorized to be appropriated",
+    "FISCAL_YEAR": "fiscal year"
+  }
+}

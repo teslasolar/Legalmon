@@ -1,0 +1,94 @@
+{
+  "_meta": {
+    "description": "Cross-title definitions - define once, reference everywhere",
+    "usage": "$D.KEY expands to full definition"
+  },
+
+  "D": {
+    "PERSON": {
+      "scope": "general",
+      "text": "individual, corporation, company, association, firm, partnership, society, joint stock company, or any other entity",
+      "source": "1 USC § 1"
+    },
+    "STATE": {
+      "scope": "general",
+      "text": "any State of the United States, the District of Columbia, Puerto Rico, the Virgin Islands, Guam, American Samoa, and the Northern Mariana Islands",
+      "variants": {
+        "state_only": "any of the 50 States",
+        "state_dc": "any State or the District of Columbia",
+        "state_terr": "any State, territory, or possession"
+      }
+    },
+    "AGENCY": {
+      "scope": "general",
+      "text": "any executive department, Government corporation, Government controlled corporation, or other establishment in the executive branch, or independent regulatory agency",
+      "source": "5 USC § 551"
+    },
+    "COURT": {
+      "scope": "judicial",
+      "text": "any court of the United States, or court of a State or territory",
+      "variants": {
+        "federal": "district courts, courts of appeals, Supreme Court",
+        "article_iii": "courts established under Article III of the Constitution"
+      }
+    },
+    "COMMERCE": {
+      "scope": "regulatory",
+      "text": "trade, traffic, commerce, transportation, or communication among the several States, or between any State and any place outside thereof",
+      "source": "Commerce Clause, Art. I § 8"
+    },
+    "CHILD": {
+      "scope": "general",
+      "text": "individual who has not attained the age of 18 years",
+      "variants": {
+        "minor": "under 18",
+        "juvenile": "under 18 for criminal purposes",
+        "infant": "under age of majority in relevant State"
+      }
+    },
+    "FELONY": {
+      "scope": "criminal",
+      "text": "offense punishable by imprisonment for more than one year",
+      "source": "18 USC § 3559"
+    },
+    "MISDEMEANOR": {
+      "scope": "criminal",
+      "text": "offense punishable by imprisonment for one year or less",
+      "source": "18 USC § 3559"
+    },
+    "WILLFULLY": {
+      "scope": "criminal",
+      "text": "voluntarily and intentionally, and with specific intent to do something the law forbids",
+      "note": "Requires knowledge of unlawfulness"
+    },
+    "KNOWINGLY": {
+      "scope": "criminal",
+      "text": "with awareness of the nature of the conduct or circumstances",
+      "note": "Does not require intent to violate law"
+    },
+    "RECKLESSLY": {
+      "scope": "criminal",
+      "text": "consciously disregarding a substantial and unjustifiable risk"
+    },
+    "NEGLIGENTLY": {
+      "scope": "criminal",
+      "text": "failing to perceive a substantial and unjustifiable risk that would be apparent to a reasonable person"
+    },
+    "REASONABLE": {
+      "scope": "general",
+      "text": "what a reasonable person would do under similar circumstances"
+    },
+    "MATERIAL": {
+      "scope": "general",
+      "text": "having a natural tendency to influence, or be capable of influencing, the decision"
+    },
+    "SUBSTANTIAL": {
+      "scope": "general",
+      "text": "of real worth and importance; considerable in quantity or degree"
+    },
+    "APPROPRIATE": {
+      "scope": "delegation",
+      "text": "as determined by the Secretary/Administrator/official in their discretion"
+    }
+  }
+}
