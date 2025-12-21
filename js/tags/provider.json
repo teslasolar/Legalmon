@@ -33,10 +33,11 @@
     "udt/battle-turns.js",
     "udt/battle-motion.js",
     "udt/replay-state.js",
+    "udt/replay-helpers.js",
     "udt/replay-ui.js",
     "udt/replay-turns.js",
     "udt/replay-controls.js",
-    "udt/replay-helpers.js"
+    "udt/replay-loader.js"
   ],
   "loadOrder": "sequential"
 }
