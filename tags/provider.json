@@ -1,0 +1,21 @@
+{
+  "tagProvider": "LEGALMON_GLOBAL",
+  "version": "1.0.0",
+  "standard": "ISA-95/88/101",
+  "description": "Global tag provider for Legalmon game system",
+  "enterprise": {
+    "site": "LEGALMON_GAME",
+    "area": "EDUCATIONAL_LEGAL"
+  },
+  "globalTags": {
+    "GAME_STATE": { "type": "UDT", "ref": "js/udt/game-state.js" },
+    "LEGAL_TYPES": { "type": "UDT", "ref": "js/udt/legal-types.js" },
+    "BATTLE_SYSTEM": { "type": "UDT", "ref": "js/udt/battle-core.js" },
+    "KONOMI_SYSTEM": { "type": "UDT", "ref": "js/udt/konomi-core.js" }
+  },
+  "modules": {
+    "html": { "tagProvider": "html/tags/provider.json" },
+    "js": { "tagProvider": "js/tags/provider.json" },
+    "css": { "tagProvider": "css/tags/provider.json" }
+  }
+}

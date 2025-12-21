@@ -4,66 +4,95 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>LEGALMON - Learn Law Through Battle!</title>
-    <link rel="stylesheet" href="css/style.css">
     <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
 </head>
 <body>
     <div id="game-container">
-        <!-- Components loaded dynamically -->
         <div id="components-container"></div>
     </div>
 
-    <!-- Component Loader -->
+    <!-- ISA-95/88/101 UDT Tag Provider Loader -->
     <script>
-        // List of HTML components to load
-        const components = [
-            'html/title-screen.html',
-            'html/character-screen.html',
-            'html/game-screen.html',
-            'html/battle-screen.html',
-            'html/party-screen.html',
-            'html/codex-screen.html',
-            'html/about-screen.html',
-            'html/motion-screen.html',
-            'html/konomi-overlay.html'
-        ];
+        /**
+         * KONOMI UDT Loader
+         * Loads modules from tag provider definitions
+         * ISA-95: Enterprise integration
+         * ISA-88: Batch control (JS modules)
+         * ISA-101: HMI (CSS/HTML)
+         */
+        class TagProviderLoader {
+            constructor() {
+                this.loaded = { js: [], css: [], html: [] };
+            }
 
-        // Load all components
-        async function loadComponents() {
-            const container = document.getElementById('components-container');
+            async loadProvider(providerPath) {
+                const response = await fetch(providerPath);
+                return response.json();
+            }
 
-            for (const componentPath of components) {
-                try {
-                    const response = await fetch(componentPath);
-                    if (response.ok) {
-                        const html = await response.text();
-                        container.insertAdjacentHTML('beforeend', html);
-                    } else {
-                        console.warn(`Failed to load ${componentPath}`);
-                    }
-                } catch (error) {
-                    console.error(`Error loading ${componentPath}:`, error);
+            async loadCSS(udts, basePath) {
+                for (const udt of udts) {
+                    const link = document.createElement('link');
+                    link.rel = 'stylesheet';
+                    link.href = `css/${udt}`;
+                    document.head.appendChild(link);
+                    this.loaded.css.push(udt);
                 }
             }
 
-            // Initialize game after components are loaded
-            initializeGame();
+            async loadJS(udts, basePath) {
+                for (const udt of udts) {
+                    await new Promise((resolve, reject) => {
+                        const script = document.createElement('script');
+                        script.src = `js/${udt}`;
+                        script.onload = resolve;
+                        script.onerror = reject;
+                        document.body.appendChild(script);
+                    });
+                    this.loaded.js.push(udt);
+                }
+            }
+
+            async loadHTML(components, basePath) {
+                const container = document.getElementById('components-container');
+                for (const comp of components) {
+                    const response = await fetch(`html/${comp}`);
+                    if (response.ok) {
+                        container.insertAdjacentHTML('beforeend', await response.text());
+                        this.loaded.html.push(comp);
+                    }
+                }
+            }
+
+            async initialize() {
+                console.log('🧬 KONOMI Tag Provider Loader initializing...');
+
+                // Load CSS UDTs (ISA-101)
+                const cssProvider = await this.loadProvider('css/tags/provider.json');
+                await this.loadCSS(cssProvider.udts);
+
+                // Load JS UDTs (ISA-88)
+                const jsProvider = await this.loadProvider('js/tags/provider.json');
+                await this.loadJS(jsProvider.udts);
+
+                // Load HTML components (ISA-101)
+                const htmlProvider = await this.loadProvider('html/tags/provider.json');
+                await this.loadHTML(htmlProvider.components);
+
+                // Load game controller
+                await this.loadJS(['game.js'], 'js/');
+
+                console.log('✅ All UDTs loaded:', this.loaded);
+                return this.loaded;
+            }
         }
 
-        // Start loading when DOM is ready
-        document.addEventListener('DOMContentLoaded', loadComponents);
-    </script>
+        // Initialize on DOM ready
+        document.addEventListener('DOMContentLoaded', async () => {
+            const loader = new TagProviderLoader();
+            await loader.initialize();
 
-    <!-- Game Scripts -->
-    <script src="js/legalmon-data.js"></script>
-    <script src="js/battle-system.js"></script>
-    <script src="js/konomi-system.js"></script>
-    <script src="js/game.js"></script>
-
-    <!-- Initialization wrapper -->
-    <script>
-        function initializeGame() {
-            // Initialize all screens
+            // Initialize game screens
             initTitleScreen();
             initCharacterScreen();
             initGameScreen();
@@ -73,11 +102,8 @@
             initAboutScreen();
             initKonomiAdvisor();
 
-            // Initialize Konomi system
-            konomiSystem.initialize().then(() => {
-                console.log('🎮 LEGALMON initialized!');
-            });
-        }
+            console.log('🎮 LEGALMON initialized!');
+        });
     </script>
 </body>
 </html>

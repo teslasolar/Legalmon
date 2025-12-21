@@ -1,0 +1,61 @@
+/**
+ * UDT: CSSBattle
+ * ISA-101 Battle UI
+ * Battle screen styles
+ */
+#battle-screen { padding: 0; justify-content: flex-start; }
+
+#battle-arena {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    background: linear-gradient(180deg, #1a1a3e 0%, #2a2a4e 50%, #1a1a3e 100%);
+    min-height: 300px;
+}
+
+.battle-panel {
+    background: var(--bg-medium);
+    border: 3px solid var(--accent-blue);
+    border-radius: 10px;
+    padding: 15px;
+    margin: 10px 0;
+}
+
+#opponent-panel { align-self: flex-end; width: 60%; }
+#player-panel { align-self: flex-start; width: 60%; }
+
+.standing-bar {
+    height: 20px;
+    background: var(--bg-dark);
+    border: 2px solid var(--text-dim);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 5px;
+}
+
+.standing-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--success) 0%, #00cc66 100%);
+    transition: width 0.5s ease;
+}
+
+.standing-fill.low { background: linear-gradient(90deg, var(--danger) 0%, #cc0000 100%); }
+.standing-fill.medium { background: linear-gradient(90deg, var(--warning) 0%, #cc8800 100%); }
+
+.legalmon-sprite {
+    width: 120px; height: 120px;
+    margin: 10px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 60px;
+    background: var(--bg-dark);
+    border-radius: 50%;
+    animation: spriteFloat 3s ease-in-out infinite;
+}
+
+@keyframes spriteFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}

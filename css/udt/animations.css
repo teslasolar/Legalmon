@@ -1,0 +1,35 @@
+/**
+ * UDT: CSSAnimations
+ * ISA-101 Motion
+ * Animation definitions
+ */
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+}
+
+.shake { animation: shake 0.3s ease; }
+
+@keyframes flash {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.3; }
+}
+
+.flash { animation: flash 0.2s ease 3; }
+
+@keyframes slideIn {
+    from { transform: translateY(20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.slide-in { animation: slideIn 0.3s ease; }
+
+@media (max-width: 600px) {
+    .game-title { font-size: 1.8em; }
+    .specialty-grid { grid-template-columns: 1fr; }
+    .motion-types { grid-template-columns: 1fr; }
+    #main-battle-options { grid-template-columns: 1fr; }
+    #move-options { grid-template-columns: 1fr; }
+    .battle-panel { width: 90%; }
+}

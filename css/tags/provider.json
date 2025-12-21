@@ -1,0 +1,18 @@
+{
+  "tagProvider": "LEGALMON_CSS",
+  "parent": "../tags/provider.json",
+  "standard": "ISA-101",
+  "udts": [
+    "udt/variables.css",
+    "udt/base.css",
+    "udt/buttons.css",
+    "udt/panels.css",
+    "udt/title.css",
+    "udt/game-screen.css",
+    "udt/battle.css",
+    "udt/battle-log.css",
+    "udt/types.css",
+    "udt/animations.css"
+  ],
+  "loadOrder": "sequential"
+}

@@ -1,0 +1,58 @@
+/**
+ * UDT: CSSButtons
+ * ISA-101 Controls
+ * Button styles
+ */
+.menu-btn {
+    font-family: var(--font-pixel);
+    font-size: 14px;
+    padding: 15px 40px;
+    background: linear-gradient(180deg, var(--bg-light) 0%, var(--bg-medium) 100%);
+    border: 3px solid var(--accent-gold);
+    color: var(--text-light);
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.menu-btn:hover {
+    background: var(--accent-gold);
+    color: var(--bg-dark);
+    transform: scale(1.05);
+    box-shadow: 0 0 20px var(--accent-gold);
+}
+
+.menu-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.back-btn {
+    margin-top: 20px;
+    padding: 10px 30px;
+    font-family: var(--font-retro);
+    font-size: 18px;
+    background: transparent;
+    border: 2px solid var(--accent-blue);
+    color: var(--accent-blue);
+    cursor: pointer;
+}
+
+.back-btn:hover {
+    background: var(--accent-blue);
+    color: var(--bg-dark);
+}
+
+.nav-btn {
+    padding: 10px 20px;
+    background: transparent;
+    border: 2px solid var(--text-dim);
+    color: var(--text-light);
+    cursor: pointer;
+    font-family: var(--font-retro);
+    border-radius: 5px;
+}
+
+.nav-btn:hover {
+    border-color: var(--accent-gold);
+    color: var(--accent-gold);
+}

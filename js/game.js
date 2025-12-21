@@ -1,27 +1,9 @@
 /**
  * LEGALMON - Main Game Controller
- * Educational legal creature battling game
+ * ISA-88 Control Recipe
+ * Screen management and UI logic
+ * GameState defined in udt/game-state.js
  */
-
-// ═══════════════════════════════════════════════════════════════
-// GAME STATE
-// ═══════════════════════════════════════════════════════════════
-
-const GameState = {
-    player: {
-        name: '',
-        specialty: '',
-        party: [],
-        briefcase: [], // Items
-        badges: [],
-        money: 500,
-        currentLocation: 'law-school'
-    },
-    discovered: new Set(),
-    currentScreen: 'title',
-    battleState: null,
-    saveSlot: 'legalmon_save_1'
-};
 
 // ═══════════════════════════════════════════════════════════════
 // SCREEN MANAGEMENT

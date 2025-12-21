@@ -1,0 +1,29 @@
+/**
+ * UDT: CSSVariables
+ * ISA-101 Style Guide
+ * Design tokens
+ */
+:root {
+    --type-constitutional: #FFD700;
+    --type-criminal: #8B0000;
+    --type-civil: #4169E1;
+    --type-corporate: #2F4F4F;
+    --type-property: #228B22;
+    --type-contract: #FF8C00;
+    --type-administrative: #9370DB;
+    --type-tax: #006400;
+    --type-environmental: #20B2AA;
+    --type-labor: #CD853F;
+    --bg-dark: #1a1a2e;
+    --bg-medium: #16213e;
+    --bg-light: #0f3460;
+    --accent-gold: #d4af37;
+    --accent-blue: #00d4ff;
+    --text-light: #e8e8e8;
+    --text-dim: #888;
+    --success: #00ff88;
+    --danger: #ff4444;
+    --warning: #ffaa00;
+    --font-pixel: 'Press Start 2P', cursive;
+    --font-retro: 'VT323', monospace;
+}

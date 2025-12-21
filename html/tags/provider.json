@@ -1,0 +1,17 @@
+{
+  "tagProvider": "LEGALMON_HTML",
+  "parent": "../tags/provider.json",
+  "standard": "ISA-101",
+  "components": [
+    "title-screen.html",
+    "character-screen.html",
+    "game-screen.html",
+    "battle-screen.html",
+    "party-screen.html",
+    "codex-screen.html",
+    "about-screen.html",
+    "motion-screen.html",
+    "konomi-overlay.html"
+  ],
+  "loadOrder": "sequential"
+}

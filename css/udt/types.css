@@ -1,0 +1,34 @@
+/**
+ * UDT: CSSTypes
+ * ISA-101 Components
+ * Type badge styles
+ */
+.type-badge {
+    font-size: 12px;
+    padding: 3px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+
+.type-constitutional { background: var(--type-constitutional); color: #000; }
+.type-criminal { background: var(--type-criminal); color: #fff; }
+.type-civil { background: var(--type-civil); color: #fff; }
+.type-corporate { background: var(--type-corporate); color: #fff; }
+.type-property { background: var(--type-property); color: #fff; }
+.type-contract { background: var(--type-contract); color: #000; }
+.type-administrative { background: var(--type-administrative); color: #fff; }
+.type-tax { background: var(--type-tax); color: #fff; }
+.type-environmental { background: var(--type-environmental); color: #000; }
+.type-labor { background: var(--type-labor); color: #fff; }
+
+.legalmon-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.legalmon-info span:first-child {
+    font-family: var(--font-pixel);
+    font-size: 14px;
+}
