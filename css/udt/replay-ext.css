@@ -1,54 +1,114 @@
-/* Replay Screen Extended Styles */
-.replay-arbiter {
-    text-align: center;
-    padding: 0.5rem;
-    background: linear-gradient(135deg, #2a1f4e, #1a1a2e);
-    border: 2px solid var(--gold);
+/**
+ * UDT: CSSReplayExt
+ * Battle sprites and info boxes
+ */
+
+/* Opponent Area - Top Right */
+.opponent-area {
+    position: absolute;
+    top: 10px; right: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+    z-index: 10;
+}
+
+.opponent-info-box {
+    background: linear-gradient(180deg, #f8f8f8, #e0e0e0);
+    border: 3px solid #404040;
     border-radius: 8px;
-    margin: 0.5rem 0;
+    padding: 8px 12px;
+    min-width: 180px;
+    box-shadow: 2px 2px 0 #000;
 }
 
-.replay-phase {
-    font-size: 1rem;
-    color: var(--gold);
-    text-align: center;
-    padding: 0.5rem;
-    background: var(--panel-bg);
-    border: 1px solid var(--border);
-    width: 100%;
-    max-width: 600px;
+.opponent-platform {
+    position: absolute;
+    top: 60px; right: 60px;
 }
 
-.replay-log {
-    width: 100%;
-    max-width: 600px;
-    height: 120px;
-    background: var(--panel-bg);
-    border: 2px solid var(--border);
+/* Player Area - Bottom Left */
+.player-area {
+    position: absolute;
+    bottom: 10px; left: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    z-index: 10;
+}
+
+.player-info-box {
+    background: linear-gradient(180deg, #f8f8f8, #e0e0e0);
+    border: 3px solid #404040;
     border-radius: 8px;
-    overflow-y: auto;
-    padding: 0.5rem;
+    padding: 8px 12px;
+    min-width: 180px;
+    box-shadow: 2px 2px 0 #000;
 }
 
-.replay-messages .replay-msg {
-    padding: 0.25rem 0.5rem;
-    margin-bottom: 0.25rem;
-    font-size: 0.75rem;
-    border-left: 3px solid var(--accent);
+.player-platform {
+    position: absolute;
+    bottom: 60px; left: 80px;
 }
 
-.replay-msg.ruling {
-    border-left-color: var(--gold);
-    background: rgba(255, 215, 0, 0.1);
+/* Info Box Contents */
+.mon-name {
+    font-family: var(--font-pixel);
+    font-size: 14px;
+    color: #1a1a1a;
+    font-weight: bold;
+    margin-bottom: 4px;
 }
 
-.replay-msg.landmark {
-    border-left-color: #ff4444;
-    background: rgba(255, 68, 68, 0.2);
-    animation: landmark-glow 1s infinite;
+.standing-bar-container { display: flex; align-items: center; gap: 8px; }
+.standing-label { font-size: 10px; color: #d4af37; font-weight: bold; }
+.standing-bar {
+    flex: 1;
+    height: 8px;
+    background: #404040;
+    border-radius: 4px;
+    overflow: hidden;
+}
+.standing-fill {
+    height: 100%;
+    background: linear-gradient(180deg, #5f5 0%, #2a2 100%);
+    transition: width 0.5s ease;
 }
 
-@keyframes landmark-glow {
-    0%, 100% { box-shadow: 0 0 5px var(--gold); }
-    50% { box-shadow: 0 0 20px var(--gold); }
+/* Battle Sprites */
+.battle-sprite {
+    font-size: 80px;
+    filter: drop-shadow(4px 4px 0 rgba(0,0,0,0.3));
+    animation: sprite-idle 2s ease-in-out infinite;
+}
+
+.opponent-sprite { transform: scaleX(-1); }
+
+@keyframes sprite-idle {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+
+.opponent-sprite { animation: sprite-idle-flip 2s ease-in-out infinite; }
+@keyframes sprite-idle-flip {
+    0%, 100% { transform: scaleX(-1) translateY(0); }
+    50% { transform: scaleX(-1) translateY(-8px); }
+}
+
+/* Arbiter in background */
+.arbiter-area {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -60%);
+    text-align: center;
+    opacity: 0.6;
+    z-index: 5;
+}
+.arbiter-sprite { font-size: 50px; }
+.arbiter-name {
+    font-size: 10px;
+    color: #fff;
+    text-shadow: 1px 1px 2px #000;
 }

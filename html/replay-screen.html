@@ -1,56 +1,83 @@
-<!-- Court Case Replay Screen -->
+<!-- Court Case Replay Screen - Pokemon Battle Style -->
 <div id="replay-screen" class="screen">
-    <div class="replay-header">
-        <h1 id="replay-case-title">Case Replay</h1>
-        <div id="replay-narrator"></div>
+    <!-- Case Title Banner -->
+    <div class="replay-banner">
+        <span id="replay-case-title">Marbury v. Madison</span>
+        <span class="replay-year" id="replay-year">1803</span>
     </div>
 
-    <div class="replay-arena">
-        <div class="replay-side petitioner">
-            <div class="replay-mon-name" id="replay-pet-name"></div>
-            <div class="replay-mon-sprite" id="replay-pet-sprite"></div>
-            <div class="replay-standing-bar">
-                <div class="standing-fill" id="replay-pet-standing"></div>
+    <!-- Battle Arena -->
+    <div class="battle-stage">
+        <!-- Opponent (Respondent) Side - Top Right -->
+        <div class="opponent-area">
+            <div class="opponent-info-box">
+                <div class="mon-name" id="replay-resp-name">MADISON</div>
+                <div class="standing-bar-container">
+                    <div class="standing-label">STANDING</div>
+                    <div class="standing-bar">
+                        <div class="standing-fill" id="replay-resp-standing"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="opponent-platform">
+                <div class="battle-sprite opponent-sprite" id="replay-resp-sprite">🏛️</div>
             </div>
         </div>
 
-        <div class="replay-vs">VS</div>
-
-        <div class="replay-side respondent">
-            <div class="replay-mon-name" id="replay-resp-name"></div>
-            <div class="replay-mon-sprite" id="replay-resp-sprite"></div>
-            <div class="replay-standing-bar">
-                <div class="standing-fill" id="replay-resp-standing"></div>
+        <!-- Player (Petitioner) Side - Bottom Left -->
+        <div class="player-area">
+            <div class="player-platform">
+                <div class="battle-sprite player-sprite" id="replay-pet-sprite">📜</div>
             </div>
+            <div class="player-info-box">
+                <div class="mon-name" id="replay-pet-name">MARBURY</div>
+                <div class="standing-bar-container">
+                    <div class="standing-label">STANDING</div>
+                    <div class="standing-bar">
+                        <div class="standing-fill" id="replay-pet-standing"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Arbiter (Judge) in center background -->
+        <div class="arbiter-area" id="replay-arbiter">
+            <div class="arbiter-sprite">⚖️</div>
+            <div class="arbiter-name">Chief Justice Marshall</div>
+        </div>
+
+        <!-- Attack animation overlay -->
+        <div class="attack-overlay" id="attack-overlay"></div>
+    </div>
+
+    <!-- Battle Dialog Box -->
+    <div class="battle-dialog">
+        <div class="dialog-phase" id="replay-phase">Opening Arguments</div>
+        <div class="dialog-content" id="replay-log">
+            <div id="replay-messages"></div>
         </div>
     </div>
 
-    <div class="replay-arbiter" id="replay-arbiter">
-        <div class="arbiter-sprite"></div>
-        <div class="arbiter-name"></div>
+    <!-- Statute Citation Box -->
+    <div class="statute-box" id="replay-statute">
+        <div class="statute-icon">📖</div>
+        <div class="statute-content">
+            <div class="statute-label">STATUTE CITED</div>
+            <div class="statute-text" id="statute-text">-</div>
+        </div>
     </div>
 
-    <div class="replay-phase" id="replay-phase"></div>
-
-    <div class="replay-log" id="replay-log">
-        <div class="replay-messages" id="replay-messages"></div>
-    </div>
-
-    <div class="replay-statute" id="replay-statute">
-        <div class="statute-label">STATUTE CITED:</div>
-        <div class="statute-text" id="statute-text"></div>
-    </div>
-
+    <!-- Battle Controls -->
     <div class="replay-controls">
-        <button class="btn" id="replay-prev">◀ PREV</button>
-        <button class="btn" id="replay-play">▶ PLAY</button>
-        <button class="btn" id="replay-next">NEXT ▶</button>
-        <button class="btn" id="replay-speed">1x</button>
+        <button class="battle-ctrl-btn" id="replay-prev">◀◀</button>
+        <button class="battle-ctrl-btn play-btn" id="replay-play">▶ PLAY</button>
+        <button class="battle-ctrl-btn" id="replay-next">▶▶</button>
+        <button class="battle-ctrl-btn speed-btn" id="replay-speed">1x</button>
     </div>
 
     <div class="replay-turn-indicator">
-        Turn <span id="replay-turn-num">0</span> / <span id="replay-turn-total">0</span>
+        TURN <span id="replay-turn-num">0</span> / <span id="replay-turn-total">10</span>
     </div>
 
-    <button class="btn btn-back" id="replay-back">← BACK TO CODEX</button>
+    <button class="btn btn-back" id="replay-back">← EXIT REPLAY</button>
 </div>

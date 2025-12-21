@@ -1,9 +1,10 @@
 {
   "case_legalmon": {
     "marbury-petitioner": {
-      "name": "Marbury's Mandamus",
+      "name": "MARBURY",
+      "fullName": "Marbury's Mandamus",
       "type": "CONSTITUTIONAL",
-      "sprite": "📜",
+      "sprite": "🦅",
       "level": 35,
       "statute": {
         "title": "Judiciary Act of 1789",
@@ -57,9 +58,10 @@
     },
 
     "madison-respondent": {
-      "name": "Madison's Defense",
+      "name": "MADISON",
+      "fullName": "Madison's Defense",
       "type": "ADMINISTRATIVE",
-      "sprite": "🏛️",
+      "sprite": "🐉",
       "level": 35,
       "statute": {
         "title": "U.S. Constitution",

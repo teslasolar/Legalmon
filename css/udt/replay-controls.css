@@ -1,59 +1,127 @@
-/* Replay Statute and Controls */
-.replay-statute {
-    width: 100%;
-    max-width: 600px;
-    padding: 0.75rem;
+/**
+ * UDT: CSSReplayControls
+ * Pokemon-style dialog and controls
+ */
+
+/* Battle Dialog Box */
+.battle-dialog {
+    background: linear-gradient(180deg, #f8f8f8, #d8d8d8);
+    border: 4px solid #404040;
+    border-radius: 12px;
+    margin: 8px;
+    padding: 12px;
+    box-shadow: 4px 4px 0 #000;
+}
+
+.dialog-phase {
+    font-family: var(--font-pixel);
+    font-size: 12px;
+    color: #d4af37;
+    background: #1a1a2e;
+    padding: 4px 12px;
+    border-radius: 10px;
+    display: inline-block;
+    margin-bottom: 8px;
+}
+
+.dialog-content {
+    height: 80px;
+    overflow-y: auto;
+    font-size: 16px;
+    color: #1a1a1a;
+    line-height: 1.4;
+}
+
+#replay-messages { display: flex; flex-direction: column; gap: 4px; }
+.replay-msg { padding: 2px 0; }
+.replay-msg.ruling { color: #b8860b; font-weight: bold; }
+.replay-msg.landmark { color: #c41e3a; font-weight: bold; animation: flash 0.5s; }
+
+@keyframes flash {
+    0%, 50%, 100% { opacity: 1; }
+    25%, 75% { opacity: 0.5; }
+}
+
+/* Statute Box */
+.statute-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
     background: #1a2a1a;
-    border: 2px solid #4a7c59;
+    border: 3px solid #3d6b3d;
     border-radius: 8px;
-    text-align: center;
+    margin: 0 8px;
+    padding: 8px 12px;
 }
 
-.statute-label {
-    font-size: 0.6rem;
-    color: #7cb987;
-    margin-bottom: 0.25rem;
-}
+.statute-icon { font-size: 24px; }
+.statute-content { flex: 1; }
+.statute-label { font-size: 10px; color: #6b9b6b; }
+.statute-text { font-size: 13px; color: #9bdb9b; font-family: var(--font-retro); }
 
-.statute-text {
-    font-size: 0.8rem;
-    color: #a8dba8;
-    font-family: 'VT323', monospace;
-}
-
+/* Control Buttons */
 .replay-controls {
     display: flex;
-    gap: 0.5rem;
-    margin: 0.5rem 0;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
 }
 
-.replay-controls .btn {
-    min-width: 60px;
+.battle-ctrl-btn {
+    background: linear-gradient(180deg, #4a4a6a, #2a2a4a);
+    border: 3px solid #6a6a8a;
+    border-radius: 8px;
+    color: #fff;
+    font-family: var(--font-pixel);
+    font-size: 14px;
+    padding: 8px 16px;
+    cursor: pointer;
+    box-shadow: 2px 2px 0 #000;
 }
+
+.battle-ctrl-btn:hover { background: linear-gradient(180deg, #5a5a7a, #3a3a5a); }
+.battle-ctrl-btn:active { transform: translate(2px, 2px); box-shadow: none; }
+.play-btn { background: linear-gradient(180deg, #4a8a4a, #2a6a2a); border-color: #6aba6a; }
+.speed-btn { min-width: 50px; }
 
 .replay-turn-indicator {
-    font-size: 0.7rem;
-    color: var(--text-dim);
+    text-align: center;
+    font-size: 12px;
+    color: #888;
+    padding: 5px;
 }
 
 #replay-back {
-    margin-top: 0.5rem;
+    display: block;
+    margin: 5px auto 15px;
 }
 
-/* Petitioner/Respondent colors */
-.petitioner .replay-mon-name {
-    color: #6ab0f3;
+/* Attack Animation Overlay */
+.attack-overlay {
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    pointer-events: none;
+    z-index: 100;
 }
 
-.respondent .replay-mon-name {
-    color: #f36a6a;
+.attack-effect {
+    position: absolute;
+    font-size: 40px;
+    animation: attack-fly 0.5s ease-out forwards;
 }
 
-.replay-side.active {
-    animation: side-pulse 0.5s ease;
+@keyframes attack-fly {
+    0% { opacity: 1; transform: scale(0.5); }
+    50% { opacity: 1; transform: scale(1.2); }
+    100% { opacity: 0; transform: scale(0.8) translateY(-20px); }
 }
 
-@keyframes side-pulse {
-    0%, 100% { transform: scale(1); }
-    50% { transform: scale(1.05); }
+/* Damage flash */
+.player-sprite.hit, .opponent-sprite.hit {
+    animation: damage-flash 0.3s;
+}
+
+@keyframes damage-flash {
+    0%, 40%, 80% { filter: brightness(1) drop-shadow(4px 4px 0 rgba(0,0,0,0.3)); }
+    20%, 60%, 100% { filter: brightness(3) drop-shadow(4px 4px 0 rgba(0,0,0,0.3)); }
 }
