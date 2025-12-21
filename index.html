@@ -9,225 +9,75 @@
 </head>
 <body>
     <div id="game-container">
-        <!-- Title Screen -->
-        <div id="title-screen" class="screen active">
-            <div class="title-content">
-                <h1 class="game-title">⚖️ LEGALMON ⚖️</h1>
-                <p class="subtitle">Learn Law Through Battle!</p>
-                <div class="title-art">
-                    <pre class="ascii-art">
-    ╔═══════════════════════════════════╗
-    ║   📜 TRAIN LEGAL CREATURES 📜     ║
-    ║   ⚔️  BATTLE WITH PRECEDENT ⚔️    ║
-    ║   🎓 BECOME A LEGAL MASTER 🎓     ║
-    ╚═══════════════════════════════════╝
-                    </pre>
-                </div>
-                <div class="menu-buttons">
-                    <button id="new-game-btn" class="menu-btn">NEW CASE</button>
-                    <button id="continue-btn" class="menu-btn">CONTINUE</button>
-                    <button id="codex-btn" class="menu-btn">LEGAL CODEX</button>
-                    <button id="about-btn" class="menu-btn">ABOUT</button>
-                </div>
-                <p class="disclaimer">Educational game based on U.S. Code</p>
-            </div>
-        </div>
-
-        <!-- Character Creation -->
-        <div id="character-screen" class="screen">
-            <div class="panel">
-                <h2>📋 BAR REGISTRATION</h2>
-                <div class="form-group">
-                    <label>Your Name:</label>
-                    <input type="text" id="player-name" maxlength="12" placeholder="Esq.">
-                </div>
-                <div class="form-group">
-                    <label>Choose Your Specialty:</label>
-                    <div class="specialty-grid">
-                        <button class="specialty-btn" data-specialty="constitutional">
-                            🏛️ Constitutional<br><small>Rights & Liberties</small>
-                        </button>
-                        <button class="specialty-btn" data-specialty="criminal">
-                            ⚔️ Criminal<br><small>Prosecution & Defense</small>
-                        </button>
-                        <button class="specialty-btn" data-specialty="civil">
-                            📋 Civil<br><small>Torts & Disputes</small>
-                        </button>
-                    </div>
-                </div>
-                <div class="starter-preview" id="starter-preview">
-                    <!-- Filled by JS -->
-                </div>
-                <button id="start-journey-btn" class="menu-btn" disabled>BEGIN YOUR LEGAL JOURNEY</button>
-            </div>
-        </div>
-
-        <!-- Main Game Screen -->
-        <div id="game-screen" class="screen">
-            <div id="location-header">
-                <span id="location-name">Law School Campus</span>
-                <span id="player-info"></span>
-            </div>
-
-            <div id="game-area">
-                <div id="dialogue-box" class="hidden">
-                    <div id="dialogue-speaker"></div>
-                    <div id="dialogue-text"></div>
-                    <div id="dialogue-choices"></div>
-                </div>
-
-                <div id="exploration-area">
-                    <div id="scene-description"></div>
-                    <div id="action-buttons"></div>
-                </div>
-            </div>
-
-            <div id="bottom-menu">
-                <button class="nav-btn" data-action="party">📚 PARTY</button>
-                <button class="nav-btn" data-action="briefcase">💼 BRIEFCASE</button>
-                <button class="nav-btn" data-action="codex">📖 CODEX</button>
-                <button class="nav-btn" data-action="save">💾 SAVE</button>
-            </div>
-        </div>
-
-        <!-- Battle Screen -->
-        <div id="battle-screen" class="screen">
-            <div id="battle-arena">
-                <div id="opponent-panel" class="battle-panel">
-                    <div class="legalmon-info">
-                        <span id="opponent-name">???</span>
-                        <span id="opponent-type" class="type-badge"></span>
-                    </div>
-                    <div class="standing-bar">
-                        <div id="opponent-standing-fill" class="standing-fill"></div>
-                    </div>
-                    <span id="opponent-standing-text">Standing: 100/100</span>
-                    <div id="opponent-sprite" class="legalmon-sprite"></div>
-                </div>
-
-                <div id="player-panel" class="battle-panel">
-                    <div id="player-sprite" class="legalmon-sprite"></div>
-                    <div class="legalmon-info">
-                        <span id="player-legalmon-name">???</span>
-                        <span id="player-type" class="type-badge"></span>
-                    </div>
-                    <div class="standing-bar">
-                        <div id="player-standing-fill" class="standing-fill"></div>
-                    </div>
-                    <span id="player-standing-text">Standing: 100/100</span>
-                </div>
-            </div>
-
-            <div id="battle-log">
-                <div id="battle-messages"></div>
-            </div>
-
-            <div id="battle-menu">
-                <div id="main-battle-options">
-                    <button class="battle-btn" data-action="argue">⚔️ ARGUE</button>
-                    <button class="battle-btn" data-action="motion">📜 MOTION</button>
-                    <button class="battle-btn" data-action="switch">🔄 SWITCH</button>
-                    <button class="battle-btn" data-action="settle">🤝 SETTLE</button>
-                </div>
-                <div id="move-options" class="hidden">
-                    <!-- Filled by JS -->
-                </div>
-            </div>
-        </div>
-
-        <!-- Party Screen -->
-        <div id="party-screen" class="screen">
-            <div class="panel full-panel">
-                <h2>📚 YOUR LEGAL TEAM</h2>
-                <div id="party-list"></div>
-                <button class="back-btn" data-screen="game">← BACK</button>
-            </div>
-        </div>
-
-        <!-- Codex Screen -->
-        <div id="codex-screen" class="screen">
-            <div class="panel full-panel">
-                <h2>📖 LEGAL CODEX</h2>
-                <div class="codex-tabs">
-                    <button class="codex-tab active" data-tab="discovered">DISCOVERED</button>
-                    <button class="codex-tab" data-tab="types">LEGAL TYPES</button>
-                    <button class="codex-tab" data-tab="moves">LEGAL ACTIONS</button>
-                </div>
-                <div id="codex-content"></div>
-                <button class="back-btn" data-screen="game">← BACK</button>
-            </div>
-        </div>
-
-        <!-- About Screen -->
-        <div id="about-screen" class="screen">
-            <div class="panel">
-                <h2>⚖️ ABOUT LEGALMON ⚖️</h2>
-                <div class="about-content">
-                    <p><strong>LEGALMON</strong> is an educational game that teaches
-                    U.S. law through creature-battling gameplay.</p>
-
-                    <h3>🎮 How to Play:</h3>
-                    <ul>
-                        <li>🎓 You are a law student training legal creatures</li>
-                        <li>📜 Each Legalmon represents a legal concept from the U.S. Code</li>
-                        <li>⚔️ Battle using legal arguments and precedents</li>
-                        <li>📋 File motions to recruit wild Legalmon to your team</li>
-                        <li>🏛️ Win cases to progress and learn more law!</li>
-                    </ul>
-
-                    <h3>📚 Legal Types:</h3>
-                    <p>Constitutional • Criminal • Civil • Corporate • Property •
-                    Contract • Administrative • Tax • Environmental • Labor</p>
-
-                    <h3>⚖️ Educational Note:</h3>
-                    <p>This game simplifies legal concepts for entertainment.
-                    For actual legal advice, consult a licensed attorney!</p>
-
-                    <h3>🔧 Built With:</h3>
-                    <p>Konomi System • FemtoLLM Architecture • Pure JavaScript</p>
-                </div>
-                <button class="back-btn" data-screen="title">← BACK</button>
-            </div>
-        </div>
-
-        <!-- Motion Filing Screen (Capture Mechanic) -->
-        <div id="motion-screen" class="screen">
-            <div class="panel">
-                <h2>📜 FILE A MOTION</h2>
-                <div id="motion-content">
-                    <p>Prepare your legal argument to recruit this Legalmon!</p>
-                    <div id="motion-target"></div>
-                    <div class="motion-types">
-                        <button class="motion-btn" data-motion="summons">
-                            📋 SUMMONS<br><small>Basic recruitment</small>
-                        </button>
-                        <button class="motion-btn" data-motion="subpoena">
-                            ⚡ SUBPOENA<br><small>Compel appearance</small>
-                        </button>
-                        <button class="motion-btn" data-motion="writ">
-                            👑 WRIT<br><small>Court order</small>
-                        </button>
-                    </div>
-                    <div id="motion-result"></div>
-                </div>
-            </div>
-        </div>
+        <!-- Components loaded dynamically -->
+        <div id="components-container"></div>
     </div>
 
-    <!-- Konomi AI System Integration -->
-    <div id="konomi-overlay" class="hidden">
-        <div id="konomi-panel">
-            <h3>🧠 KONOMI LEGAL ADVISOR</h3>
-            <div id="konomi-output"></div>
-            <input type="text" id="konomi-input" placeholder="Ask about legal concepts...">
-            <button id="konomi-submit">CONSULT</button>
-            <button id="konomi-close">CLOSE</button>
-        </div>
-    </div>
+    <!-- Component Loader -->
+    <script>
+        // List of HTML components to load
+        const components = [
+            'html/title-screen.html',
+            'html/character-screen.html',
+            'html/game-screen.html',
+            'html/battle-screen.html',
+            'html/party-screen.html',
+            'html/codex-screen.html',
+            'html/about-screen.html',
+            'html/motion-screen.html',
+            'html/konomi-overlay.html'
+        ];
 
+        // Load all components
+        async function loadComponents() {
+            const container = document.getElementById('components-container');
+
+            for (const componentPath of components) {
+                try {
+                    const response = await fetch(componentPath);
+                    if (response.ok) {
+                        const html = await response.text();
+                        container.insertAdjacentHTML('beforeend', html);
+                    } else {
+                        console.warn(`Failed to load ${componentPath}`);
+                    }
+                } catch (error) {
+                    console.error(`Error loading ${componentPath}:`, error);
+                }
+            }
+
+            // Initialize game after components are loaded
+            initializeGame();
+        }
+
+        // Start loading when DOM is ready
+        document.addEventListener('DOMContentLoaded', loadComponents);
+    </script>
+
+    <!-- Game Scripts -->
     <script src="js/legalmon-data.js"></script>
     <script src="js/battle-system.js"></script>
     <script src="js/konomi-system.js"></script>
     <script src="js/game.js"></script>
+
+    <!-- Initialization wrapper -->
+    <script>
+        function initializeGame() {
+            // Initialize all screens
+            initTitleScreen();
+            initCharacterScreen();
+            initGameScreen();
+            initBattleScreen();
+            initPartyScreen();
+            initCodexScreen();
+            initAboutScreen();
+            initKonomiAdvisor();
+
+            // Initialize Konomi system
+            konomiSystem.initialize().then(() => {
+                console.log('🎮 LEGALMON initialized!');
+            });
+        }
+    </script>
 </body>
 </html>

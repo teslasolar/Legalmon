@@ -311,7 +311,7 @@ function handleAction(action) {
 function searchForWildLegalmon() {
     const encounter = getRandomEncounter(GameState.player.currentLocation);
 
-    if (encounter && Math.random() < 0.7) {
+    if (encounter && Math.random() < 0.95) {
         // Wild encounter!
         startWildBattle(encounter);
     } else {
@@ -1307,19 +1307,5 @@ function initAboutScreen() {
 // INITIALIZATION
 // ═══════════════════════════════════════════════════════════════
 
-document.addEventListener('DOMContentLoaded', () => {
-    // Initialize all screens
-    initTitleScreen();
-    initCharacterScreen();
-    initGameScreen();
-    initBattleScreen();
-    initPartyScreen();
-    initCodexScreen();
-    initAboutScreen();
-    initKonomiAdvisor();
-
-    // Initialize Konomi system
-    konomiSystem.initialize().then(() => {
-        console.log('🎮 LEGALMON initialized!');
-    });
-});
+// Initialization is handled by index.html component loader
+// All init functions are called after components are loaded

@@ -1,0 +1,44 @@
+<!-- Battle Screen Component -->
+<div id="battle-screen" class="screen">
+    <div id="battle-arena">
+        <div id="opponent-panel" class="battle-panel">
+            <div class="legalmon-info">
+                <span id="opponent-name">???</span>
+                <span id="opponent-type" class="type-badge"></span>
+            </div>
+            <div class="standing-bar">
+                <div id="opponent-standing-fill" class="standing-fill"></div>
+            </div>
+            <span id="opponent-standing-text">Standing: 100/100</span>
+            <div id="opponent-sprite" class="legalmon-sprite"></div>
+        </div>
+
+        <div id="player-panel" class="battle-panel">
+            <div id="player-sprite" class="legalmon-sprite"></div>
+            <div class="legalmon-info">
+                <span id="player-legalmon-name">???</span>
+                <span id="player-type" class="type-badge"></span>
+            </div>
+            <div class="standing-bar">
+                <div id="player-standing-fill" class="standing-fill"></div>
+            </div>
+            <span id="player-standing-text">Standing: 100/100</span>
+        </div>
+    </div>
+
+    <div id="battle-log">
+        <div id="battle-messages"></div>
+    </div>
+
+    <div id="battle-menu">
+        <div id="main-battle-options">
+            <button class="battle-btn" data-action="argue">⚔️ ARGUE</button>
+            <button class="battle-btn" data-action="motion">📜 MOTION</button>
+            <button class="battle-btn" data-action="switch">🔄 SWITCH</button>
+            <button class="battle-btn" data-action="settle">🤝 SETTLE</button>
+        </div>
+        <div id="move-options" class="hidden">
+            <!-- Filled by JS -->
+        </div>
+    </div>
+</div>
