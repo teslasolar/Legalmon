@@ -1,0 +1,172 @@
+{
+  "case_legalmon": {
+    "marbury-petitioner": {
+      "name": "Marbury's Mandamus",
+      "type": "CONSTITUTIONAL",
+      "sprite": "📜",
+      "level": 35,
+      "statute": {
+        "title": "Judiciary Act of 1789",
+        "section": "§ 13",
+        "text": "The Supreme Court shall have power to issue writs of mandamus, in cases warranted by the principles and usages of law, to any courts appointed, or persons holding office, under the authority of the United States."
+      },
+      "stats": {
+        "standing": 85,
+        "argument": 90,
+        "defense": 60,
+        "speed": 70
+      },
+      "moves": [
+        {
+          "id": "mandamus-writ",
+          "name": "Writ of Mandamus",
+          "type": "CIVIL",
+          "power": 80,
+          "accuracy": 85,
+          "statute": "Judiciary Act § 13",
+          "description": "Command a government officer to perform a ministerial duty"
+        },
+        {
+          "id": "vested-right",
+          "name": "Vested Right Claim",
+          "type": "CONSTITUTIONAL",
+          "power": 70,
+          "accuracy": 95,
+          "statute": "Common Law",
+          "description": "Assert a legally protected property interest"
+        },
+        {
+          "id": "original-jurisdiction",
+          "name": "Original Jurisdiction",
+          "type": "CONSTITUTIONAL",
+          "power": 75,
+          "accuracy": 80,
+          "statute": "Judiciary Act § 13",
+          "description": "Invoke Supreme Court's direct authority"
+        },
+        {
+          "id": "remedy-demand",
+          "name": "Demand Remedy",
+          "type": "CIVIL",
+          "power": 65,
+          "accuracy": 100,
+          "statute": "Maxim: Ubi jus, ibi remedium",
+          "description": "Where there is a right, there must be a remedy"
+        }
+      ]
+    },
+
+    "madison-respondent": {
+      "name": "Madison's Defense",
+      "type": "ADMINISTRATIVE",
+      "sprite": "🏛️",
+      "level": 35,
+      "statute": {
+        "title": "U.S. Constitution",
+        "section": "Article II, § 1",
+        "text": "The executive Power shall be vested in a President of the United States of America."
+      },
+      "stats": {
+        "standing": 80,
+        "argument": 75,
+        "defense": 85,
+        "speed": 65
+      },
+      "moves": [
+        {
+          "id": "executive-discretion",
+          "name": "Executive Discretion",
+          "type": "ADMINISTRATIVE",
+          "power": 70,
+          "accuracy": 90,
+          "statute": "Art. II § 1",
+          "description": "Political questions are beyond judicial review"
+        },
+        {
+          "id": "non-appearance",
+          "name": "Non-Appearance",
+          "type": "ADMINISTRATIVE",
+          "power": 0,
+          "accuracy": 100,
+          "statute": "Procedural",
+          "description": "Refuse to dignify with response",
+          "effect": { "type": "evasion_up" }
+        },
+        {
+          "id": "separation-powers",
+          "name": "Separation of Powers",
+          "type": "CONSTITUTIONAL",
+          "power": 75,
+          "accuracy": 85,
+          "statute": "Art. I-III",
+          "description": "Courts cannot command executive action"
+        },
+        {
+          "id": "political-question",
+          "name": "Political Question",
+          "type": "ADMINISTRATIVE",
+          "power": 60,
+          "accuracy": 95,
+          "statute": "Doctrine",
+          "description": "This matter is non-justiciable"
+        }
+      ]
+    },
+
+    "marshall-court": {
+      "name": "Marshall's Constitution",
+      "type": "CONSTITUTIONAL",
+      "sprite": "⚖️",
+      "level": 50,
+      "statute": {
+        "title": "U.S. Constitution",
+        "section": "Article III, § 2",
+        "text": "In all Cases affecting Ambassadors, other public Ministers and Consuls, and those in which a State shall be Party, the supreme Court shall have original Jurisdiction."
+      },
+      "stats": {
+        "standing": 100,
+        "argument": 100,
+        "defense": 100,
+        "speed": 80
+      },
+      "moves": [
+        {
+          "id": "judicial-review",
+          "name": "Judicial Review",
+          "type": "CONSTITUTIONAL",
+          "power": 100,
+          "accuracy": 100,
+          "statute": "Art. III § 2 + Art. VI",
+          "description": "THE LANDMARK MOVE: Courts can declare laws unconstitutional"
+        },
+        {
+          "id": "supremacy-clause",
+          "name": "Supremacy Clause",
+          "type": "CONSTITUTIONAL",
+          "power": 90,
+          "accuracy": 95,
+          "statute": "Art. VI, cl. 2",
+          "description": "Constitution is supreme law of the land"
+        },
+        {
+          "id": "article-iii-limit",
+          "name": "Article III Limitation",
+          "type": "CONSTITUTIONAL",
+          "power": 85,
+          "accuracy": 90,
+          "statute": "Art. III § 2",
+          "description": "Congress cannot expand original jurisdiction"
+        },
+        {
+          "id": "oath-obligation",
+          "name": "Judicial Oath",
+          "type": "CONSTITUTIONAL",
+          "power": 70,
+          "accuracy": 100,
+          "statute": "Art. VI, cl. 3",
+          "description": "Judges are bound by oath to support the Constitution"
+        }
+      ]
+    }
+  }
+}

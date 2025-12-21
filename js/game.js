@@ -897,6 +897,11 @@ function updateCodexScreen(tab) {
                 content.appendChild(entry);
             });
             break;
+
+        case 'cases':
+            content.innerHTML = '<p>Loading court cases...</p>';
+            loadCourtCaseList(content);
+            break;
     }
 }
 

@@ -12,7 +12,10 @@
     "udt/battle.css",
     "udt/battle-log.css",
     "udt/types.css",
-    "udt/animations.css"
+    "udt/animations.css",
+    "udt/replay.css",
+    "udt/replay-ext.css",
+    "udt/replay-controls.css"
   ],
   "loadOrder": "sequential"
 }

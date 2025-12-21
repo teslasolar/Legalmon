@@ -11,7 +11,8 @@
     "codex-screen.html",
     "about-screen.html",
     "motion-screen.html",
-    "konomi-overlay.html"
+    "konomi-overlay.html",
+    "replay-screen.html"
   ],
   "loadOrder": "sequential"
 }

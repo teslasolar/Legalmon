@@ -1,0 +1,141 @@
+{
+  "replay": {
+    "title": "Marbury v. Madison (1803)",
+    "format": "Legalmon Battle Replay",
+    "narrator": "Chief Justice John Marshall",
+
+    "opening": {
+      "scene": "Supreme Court Chamber, February 1803",
+      "text": "The case of William Marbury versus James Madison comes before this Court. Mr. Marbury seeks a writ of mandamus to compel delivery of his judicial commission."
+    },
+
+    "combatants": {
+      "petitioner": "marbury-petitioner",
+      "respondent": "madison-respondent",
+      "arbiter": "marshall-court"
+    },
+
+    "turns": [
+      {
+        "turn": 1,
+        "phase": "Issue I: Right to Commission",
+        "actor": "marbury-petitioner",
+        "move": "vested-right",
+        "narration": "Marbury argues his commission was signed by President Adams and sealed by the Secretary of State. The right has vested.",
+        "statute_display": "Common Law: Once signed and sealed, a commission is complete",
+        "damage": 25,
+        "effective": true
+      },
+      {
+        "turn": 2,
+        "phase": "Issue I: Right to Commission",
+        "actor": "madison-respondent",
+        "move": "executive-discretion",
+        "narration": "Madison (through his absence) implies the President has discretion over appointments.",
+        "statute_display": "Art. II § 2: President shall nominate and appoint",
+        "damage": 15,
+        "effective": false
+      },
+      {
+        "turn": 3,
+        "phase": "Issue I: Resolution",
+        "actor": "marshall-court",
+        "move": "oath-obligation",
+        "narration": "MARSHALL: 'The commission being signed, the subsequent duty of the Secretary of State is ministerial, not discretionary. MR. MARBURY HAS A RIGHT TO HIS COMMISSION.'",
+        "statute_display": "Art. VI § 3: Bound by oath to Constitution",
+        "ruling": "Marbury wins Issue I",
+        "damage": 0
+      },
+      {
+        "turn": 4,
+        "phase": "Issue II: Remedy Available",
+        "actor": "marbury-petitioner",
+        "move": "remedy-demand",
+        "narration": "Marbury invokes the ancient maxim: Where there is a legal right, there must be a legal remedy.",
+        "statute_display": "Ubi jus, ibi remedium (Blackstone's Commentaries)",
+        "damage": 30,
+        "effective": true
+      },
+      {
+        "turn": 5,
+        "phase": "Issue II: Remedy Available",
+        "actor": "madison-respondent",
+        "move": "political-question",
+        "narration": "The executive argues some matters are political and beyond judicial reach.",
+        "statute_display": "Political Question Doctrine",
+        "damage": 10,
+        "effective": false
+      },
+      {
+        "turn": 6,
+        "phase": "Issue II: Resolution",
+        "actor": "marshall-court",
+        "move": "judicial-review",
+        "narration": "MARSHALL: 'The very essence of civil liberty certainly consists in the right of every individual to claim the protection of the laws. THE GOVERNMENT OF THE UNITED STATES IS A GOVERNMENT OF LAWS, NOT OF MEN.'",
+        "statute_display": "Constitutional Principle",
+        "ruling": "Marbury wins Issue II - he has a remedy",
+        "damage": 0
+      },
+      {
+        "turn": 7,
+        "phase": "Issue III: Court's Power",
+        "actor": "marbury-petitioner",
+        "move": "original-jurisdiction",
+        "narration": "Marbury invokes Judiciary Act § 13, which grants the Supreme Court power to issue writs of mandamus.",
+        "statute_display": "Judiciary Act of 1789 § 13",
+        "damage": 40,
+        "effective": true
+      },
+      {
+        "turn": 8,
+        "phase": "Issue III: Constitutional Conflict",
+        "actor": "marshall-court",
+        "move": "article-iii-limit",
+        "narration": "MARSHALL: 'But wait. Article III enumerates the cases of original jurisdiction. Mandamus is not among them.'",
+        "statute_display": "Art. III § 2: Original jurisdiction in cases affecting ambassadors, ministers, and states",
+        "damage": 50,
+        "critical": true,
+        "target": "marbury-petitioner"
+      },
+      {
+        "turn": 9,
+        "phase": "Issue III: The Conflict",
+        "actor": "marshall-court",
+        "move": "supremacy-clause",
+        "narration": "MARSHALL: 'The Constitution is either a superior paramount law, unchangeable by ordinary means, or it is on a level with ordinary legislative acts. If the former, a legislative act contrary to the Constitution is NOT LAW.'",
+        "statute_display": "Art. VI § 2: Constitution is supreme law of the land",
+        "damage": 75,
+        "critical": true
+      },
+      {
+        "turn": 10,
+        "phase": "THE LANDMARK RULING",
+        "actor": "marshall-court",
+        "move": "judicial-review",
+        "narration": "MARSHALL: 'It is emphatically the province and duty of the judicial department to say what the law is... A law repugnant to the Constitution is VOID. JUDICIARY ACT § 13 IS UNCONSTITUTIONAL.'",
+        "statute_display": "JUDICIAL REVIEW ESTABLISHED",
+        "effect": "Creates new constitutional doctrine",
+        "critical": true,
+        "landmark": true
+      }
+    ],
+
+    "outcome": {
+      "winner": "madison-respondent",
+      "irony": "Madison wins the battle but Marshall wins the war",
+      "explanation": "By ruling against Marbury on jurisdictional grounds, Marshall avoided a confrontation with Jefferson's administration while establishing the far more powerful principle of judicial review.",
+      "legacy": [
+        "Supreme Court can declare laws unconstitutional",
+        "Constitution is supreme over statutes",
+        "Judiciary is co-equal branch with power of interpretation"
+      ]
+    },
+
+    "statutes_cited": [
+      { "name": "Judiciary Act of 1789 § 13", "status": "STRUCK DOWN" },
+      { "name": "U.S. Constitution Art. III § 2", "status": "UPHELD" },
+      { "name": "U.S. Constitution Art. VI § 2", "status": "APPLIED" },
+      { "name": "U.S. Constitution Art. II § 1-2", "status": "DISCUSSED" }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "marbury-v-madison",
+  "name": "Marbury v. Madison",
+  "citation": "5 U.S. (1 Cranch) 137 (1803)",
+  "court": "Supreme Court of the United States",
+  "decided": "1803-02-24",
+  "chief_justice": "John Marshall",
+
+  "summary": "William Marbury petitioned the Supreme Court for a writ of mandamus to compel Secretary of State James Madison to deliver his judicial commission. The Court held that while Marbury had a right to his commission, the Judiciary Act provision granting the Supreme Court original jurisdiction over writs of mandamus was unconstitutional.",
+
+  "significance": [
+    "Established the principle of judicial review",
+    "Supreme Court can declare laws unconstitutional",
+    "Defined the role of the judiciary in constitutional interpretation"
+  ],
+
+  "parties": {
+    "petitioner": {
+      "name": "William Marbury",
+      "represented_by": "Charles Lee (former Attorney General)",
+      "legalmon": "marbury-petitioner"
+    },
+    "respondent": {
+      "name": "James Madison",
+      "represented_by": "Did not appear (case decided on Marbury's petition)",
+      "legalmon": "madison-respondent"
+    }
+  },
+
+  "issues": [
+    "Does Marbury have a right to the commission?",
+    "If he has a right, does he have a remedy?",
+    "Can the Supreme Court issue a writ of mandamus as that remedy?"
+  ],
+
+  "holdings": [
+    {
+      "issue": 1,
+      "ruling": "YES - Marbury has a vested right to the commission",
+      "reasoning": "The commission was signed and sealed; delivery is merely ministerial"
+    },
+    {
+      "issue": 2,
+      "ruling": "YES - Where there is a right, there is a remedy",
+      "reasoning": "The very essence of civil liberty requires remedies for rights violations"
+    },
+    {
+      "issue": 3,
+      "ruling": "NO - The Court cannot issue the writ",
+      "reasoning": "Judiciary Act § 13 conflicts with Article III; Constitution prevails"
+    }
+  ],
+
+  "battle_replay": {
+    "description": "Watch this landmark case unfold as a Legalmon battle",
+    "turns": "turns.json"
+  }
+}

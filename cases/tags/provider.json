@@ -1,0 +1,23 @@
+{
+  "tagProvider": "LEGALMON_CASES",
+  "parent": "../../tags/provider.json",
+  "standard": "ISA-95",
+  "description": "Historical court case replays as Legalmon battles",
+  "cases": [
+    {
+      "id": "marbury-v-madison",
+      "name": "Marbury v. Madison",
+      "year": 1803,
+      "citation": "5 U.S. (1 Cranch) 137",
+      "court": "Supreme Court",
+      "significance": "Established judicial review",
+      "path": "marbury-v-madison/case.json"
+    }
+  ],
+  "upcoming": [
+    "brown-v-board",
+    "miranda-v-arizona",
+    "roe-v-wade",
+    "citizens-united"
+  ]
+}

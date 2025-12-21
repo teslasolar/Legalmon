@@ -1,0 +1,59 @@
+/* Replay Statute and Controls */
+.replay-statute {
+    width: 100%;
+    max-width: 600px;
+    padding: 0.75rem;
+    background: #1a2a1a;
+    border: 2px solid #4a7c59;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.statute-label {
+    font-size: 0.6rem;
+    color: #7cb987;
+    margin-bottom: 0.25rem;
+}
+
+.statute-text {
+    font-size: 0.8rem;
+    color: #a8dba8;
+    font-family: 'VT323', monospace;
+}
+
+.replay-controls {
+    display: flex;
+    gap: 0.5rem;
+    margin: 0.5rem 0;
+}
+
+.replay-controls .btn {
+    min-width: 60px;
+}
+
+.replay-turn-indicator {
+    font-size: 0.7rem;
+    color: var(--text-dim);
+}
+
+#replay-back {
+    margin-top: 0.5rem;
+}
+
+/* Petitioner/Respondent colors */
+.petitioner .replay-mon-name {
+    color: #6ab0f3;
+}
+
+.respondent .replay-mon-name {
+    color: #f36a6a;
+}
+
+.replay-side.active {
+    animation: side-pulse 0.5s ease;
+}
+
+@keyframes side-pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}

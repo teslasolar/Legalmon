@@ -1,0 +1,56 @@
+<!-- Court Case Replay Screen -->
+<div id="replay-screen" class="screen hidden">
+    <div class="replay-header">
+        <h1 id="replay-case-title">Case Replay</h1>
+        <div id="replay-narrator"></div>
+    </div>
+
+    <div class="replay-arena">
+        <div class="replay-side petitioner">
+            <div class="replay-mon-name" id="replay-pet-name"></div>
+            <div class="replay-mon-sprite" id="replay-pet-sprite"></div>
+            <div class="replay-standing-bar">
+                <div class="standing-fill" id="replay-pet-standing"></div>
+            </div>
+        </div>
+
+        <div class="replay-vs">VS</div>
+
+        <div class="replay-side respondent">
+            <div class="replay-mon-name" id="replay-resp-name"></div>
+            <div class="replay-mon-sprite" id="replay-resp-sprite"></div>
+            <div class="replay-standing-bar">
+                <div class="standing-fill" id="replay-resp-standing"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="replay-arbiter" id="replay-arbiter">
+        <div class="arbiter-sprite"></div>
+        <div class="arbiter-name"></div>
+    </div>
+
+    <div class="replay-phase" id="replay-phase"></div>
+
+    <div class="replay-log" id="replay-log">
+        <div class="replay-messages" id="replay-messages"></div>
+    </div>
+
+    <div class="replay-statute" id="replay-statute">
+        <div class="statute-label">STATUTE CITED:</div>
+        <div class="statute-text" id="statute-text"></div>
+    </div>
+
+    <div class="replay-controls">
+        <button class="btn" id="replay-prev">◀ PREV</button>
+        <button class="btn" id="replay-play">▶ PLAY</button>
+        <button class="btn" id="replay-next">NEXT ▶</button>
+        <button class="btn" id="replay-speed">1x</button>
+    </div>
+
+    <div class="replay-turn-indicator">
+        Turn <span id="replay-turn-num">0</span> / <span id="replay-turn-total">0</span>
+    </div>
+
+    <button class="btn btn-back" id="replay-back">← BACK TO CODEX</button>
+</div>
